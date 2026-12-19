@@ -1,0 +1,7 @@
+# Large reproducible feature caches and per-image arrays.
+sequential_cifar_cache/
+sequential_cifar_results/*.npz
+hypothesis_guided_reveal_pilot_results/
+hypothesis_guided_reveal_results/*.npz
+hypothesis_guided_reveal_results/workers/
+__pycache__/

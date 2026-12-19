@@ -1,0 +1,16 @@
+{
+  "cache": "/Users/alexeykornaev/Documents/GitHub/CV-2026/research/answer_uncertainty/sequential_cifar_cache",
+  "out": "/Users/alexeykornaev/Documents/GitHub/CV-2026/research/answer_uncertainty/sequential_cifar_results",
+  "start": 200,
+  "seeds": 10,
+  "epochs": 25,
+  "permutations": 100,
+  "threads": 2,
+  "device": "cpu",
+  "wait_for_cache": true,
+  "python": "3.9.6",
+  "torch": "2.8.0",
+  "numpy": "1.26.4",
+  "scipy": "1.11.4",
+  "matplotlib": "3.9.4"
+}

@@ -1,0 +1,1819 @@
+{
+  "seed": 200,
+  "fits": {
+    "full": {
+      "validation": 0.24042723327875137,
+      "epoch": 3,
+      "time": 124.54622529199999,
+      "parameters": 58049,
+      "width": 64
+    },
+    "bce": {
+      "validation": 0.23964956030249596,
+      "epoch": 3,
+      "time": 126.05588795899999,
+      "parameters": 58049,
+      "width": 64
+    },
+    "global_rank": {
+      "validation": 0.23957717642188073,
+      "epoch": 3,
+      "time": 124.20929604099996,
+      "parameters": 58049,
+      "width": 64
+    },
+    "global_bce": {
+      "validation": 0.2393855094909668,
+      "epoch": 3,
+      "time": 127.99342204200002,
+      "parameters": 58049,
+      "width": 64
+    },
+    "direct": {
+      "validation": 0.48757236152887345,
+      "epoch": 3,
+      "time": 160.12083533299995,
+      "parameters": 58043,
+      "width": 258
+    },
+    "concat_learned": {
+      "validation": 0.4954912522983551
+    },
+    "concat_uniform": {
+      "validation": 0.49750152300834655
+    }
+  },
+  "sources": {
+    "F": {
+      "validation": 0.6742559080886841,
+      "fold_validation": [
+        0.6807105104446411,
+        0.6879141542053223,
+        0.6867270774078369
+      ]
+    },
+    "G": {
+      "validation": 0.6664667916107178,
+      "fold_validation": [
+        0.6695421688079835,
+        0.6726688473892212,
+        0.6687861910247803
+      ]
+    }
+  },
+  "splits": {
+    "internal": {
+      "random": {
+        "accuracy": 0.7072277777777779,
+        "recovery": 0.17011750548594887,
+        "damage": 0.046998995886373206,
+        "after_wait": 0.7165833333333333,
+        "after_reveal": 0.7048888888888888
+      },
+      "fixed": {
+        "accuracy": 0.7070666551589966,
+        "recovery": 0.1717986762523651,
+        "damage": 0.04800311103463173,
+        "after_wait": 0.7166666388511658,
+        "after_reveal": 0.7046666741371155
+      },
+      "stop": {
+        "accuracy": 0.6860666871070862,
+        "recovery": 0.0,
+        "damage": 0.0,
+        "after_wait": 0.6850000023841858,
+        "after_reveal": 0.6863333582878113
+      },
+      "direct": {
+        "accuracy": 0.7082666754722595,
+        "recovery": 0.17519643902778625,
+        "damage": 0.04780876636505127,
+        "after_wait": 0.7170000076293945,
+        "after_reveal": 0.706083357334137,
+        "counts": [
+          2644,
+          2859,
+          5448,
+          4049
+        ],
+        "optional_utility": 0.7020859122276306,
+        "optional_reveal": 0.5514,
+        "predicted_gain": 0.025930697098374367,
+        "realized_gain": 0.012200006283819675,
+        "brier": 0.16657695174217224
+      },
+      "direct_uniform_input": {
+        "accuracy": 0.7062666416168213,
+        "recovery": 0.1717986762523651,
+        "damage": 0.04916917532682419,
+        "after_wait": 0.7170000076293945,
+        "after_reveal": 0.7035833597183228,
+        "counts": [
+          2531,
+          2911,
+          5364,
+          4194
+        ],
+        "optional_utility": 0.702750563621521,
+        "optional_reveal": 0.5449333333333334,
+        "predicted_gain": 0.024014098569750786,
+        "realized_gain": 0.01020000595599413,
+        "brier": 0.16584570705890656,
+        "changed": 0.0514
+      },
+      "concat_learned": {
+        "accuracy": 0.7098000049591064,
+        "recovery": 0.1785941869020462,
+        "damage": 0.04712855815887451,
+        "after_wait": 0.7229999899864197,
+        "after_reveal": 0.7064999938011169,
+        "counts": [
+          4462,
+          2633,
+          2849,
+          5056
+        ],
+        "optional_utility": 0.7019273638725281,
+        "optional_reveal": 0.43393333333333334,
+        "predicted_gain": 0.002421912271529436,
+        "realized_gain": 0.013733339495956898,
+        "brier": 0.16815775632858276
+      },
+      "concat_learned_uniform_input": {
+        "accuracy": 0.7092000246047974,
+        "recovery": 0.17795710265636444,
+        "damage": 0.04771159216761589,
+        "after_wait": 0.7193333506584167,
+        "after_reveal": 0.7066666483879089,
+        "counts": [
+          4407,
+          2689,
+          2916,
+          4988
+        ],
+        "optional_utility": 0.7028879523277283,
+        "optional_reveal": 0.4112,
+        "predicted_gain": -0.007095806300640106,
+        "realized_gain": 0.013133339583873749,
+        "brier": 0.16892747581005096,
+        "changed": 0.09806666666666666
+      },
+      "concat_uniform": {
+        "accuracy": 0.7097333073616028,
+        "recovery": 0.1813548505306244,
+        "damage": 0.04848897084593773,
+        "after_wait": 0.7226666808128357,
+        "after_reveal": 0.7064999938011169,
+        "counts": [
+          4348,
+          2703,
+          2783,
+          5166
+        ],
+        "optional_utility": 0.7027919292449951,
+        "optional_reveal": 0.42746666666666666,
+        "predicted_gain": -0.0006047246279194951,
+        "realized_gain": 0.013666672632098198,
+        "brier": 0.1684347689151764,
+        "changed": 0.2168
+      },
+      "full_conditional": {
+        "brier": 0.07131101191043854,
+        "bce": 0.2471892088651657
+      },
+      "full_F_learned": {
+        "accuracy": 0.7121999859809875,
+        "recovery": 0.18793798983097076,
+        "damage": 0.04790593683719635,
+        "after_wait": 0.7193333506584167,
+        "after_reveal": 0.7104166746139526,
+        "counts": [
+          1810,
+          3428,
+          4902,
+          4860
+        ],
+        "optional_utility": 0.7061986327171326,
+        "optional_reveal": 0.4468,
+        "predicted_gain": 0.011017125099897385,
+        "realized_gain": 0.016133340075612068,
+        "brier": 0.16383719444274902
+      },
+      "full_F_uniform": {
+        "accuracy": 0.712933361530304,
+        "recovery": 0.18369080126285553,
+        "damage": 0.044893596321344376,
+        "after_wait": 0.7193333506584167,
+        "after_reveal": 0.7113333344459534,
+        "counts": [
+          1546,
+          2987,
+          5172,
+          5295
+        ],
+        "optional_utility": 0.7058312296867371,
+        "optional_reveal": 0.41686666666666666,
+        "predicted_gain": 0.004536547232419252,
+        "realized_gain": 0.016866672784090042,
+        "brier": 0.16365671157836914,
+        "changed": 0.12493333333333333
+      },
+      "full_F_prior": {
+        "accuracy": 0.7127333283424377,
+        "recovery": 0.1843278855085373,
+        "damage": 0.045476630330085754,
+        "after_wait": 0.718999981880188,
+        "after_reveal": 0.7111666798591614,
+        "counts": [
+          1693,
+          3471,
+          4845,
+          4991
+        ],
+        "optional_utility": 0.7059133052825928,
+        "optional_reveal": 0.4086666666666667,
+        "predicted_gain": 0.004028504714369774,
+        "realized_gain": 0.016666673123836517,
+        "brier": 0.16353948414325714,
+        "changed": 0.08973333333333333
+      },
+      "full_F_true_alternative_probe": {
+        "accuracy": 0.712066650390625,
+        "recovery": 0.18751327693462372,
+        "damage": 0.04790593683719635,
+        "after_wait": 0.722000002861023,
+        "after_reveal": 0.7095833420753479,
+        "counts": [
+          1840,
+          3432,
+          4878,
+          4850
+        ],
+        "optional_utility": 0.7062092423439026,
+        "optional_reveal": 0.43906666666666666,
+        "predicted_gain": 0.01109234243631363,
+        "realized_gain": 0.01600000634789467,
+        "brier": 0.1632072925567627,
+        "changed": 0.04446666666666667
+      },
+      "full_F_exchange": {
+        "accuracy": 0.7122215032577515,
+        "recovery": 0.18494148552417755,
+        "damage": 0.046503402292728424,
+        "after_wait": 0.7206195592880249,
+        "after_reveal": 0.7101220488548279,
+        "changed": 0.1091146320104599,
+        "singleton": 0.0
+      },
+      "full_F_permute": {
+        "accuracy": 0.7121248841285706,
+        "recovery": 0.1833360493183136,
+        "damage": 0.04590968042612076,
+        "after_wait": 0.7196095585823059,
+        "after_reveal": 0.7102536559104919,
+        "changed": 0.15183128416538239,
+        "singleton": 0.0
+      },
+      "full_G_learned": {
+        "accuracy": 0.7124666571617126,
+        "recovery": 0.1883627027273178,
+        "damage": 0.04771159216761589,
+        "after_wait": 0.7163333296775818,
+        "after_reveal": 0.7114999890327454,
+        "counts": [
+          1817,
+          3677,
+          4672,
+          4834
+        ],
+        "optional_utility": 0.7089245915412903,
+        "optional_reveal": 0.42086666666666667,
+        "predicted_gain": 0.012741695158183575,
+        "realized_gain": 0.016400005668401718,
+        "brier": 0.1608646810054779
+      },
+      "full_G_uniform": {
+        "accuracy": 0.7126666903495789,
+        "recovery": 0.18411552906036377,
+        "damage": 0.045476630330085754,
+        "after_wait": 0.7176666855812073,
+        "after_reveal": 0.7114166617393494,
+        "counts": [
+          1598,
+          3181,
+          5027,
+          5194
+        ],
+        "optional_utility": 0.7095271944999695,
+        "optional_reveal": 0.40726666666666667,
+        "predicted_gain": 0.006759653799235821,
+        "realized_gain": 0.016600005328655243,
+        "brier": 0.16056613624095917,
+        "changed": 0.1178
+      },
+      "full_G_prior": {
+        "accuracy": 0.7123333215713501,
+        "recovery": 0.18369080126285553,
+        "damage": 0.045768145471811295,
+        "after_wait": 0.7146666646003723,
+        "after_reveal": 0.7117499709129333,
+        "counts": [
+          1758,
+          3624,
+          4706,
+          4912
+        ],
+        "optional_utility": 0.7093012928962708,
+        "optional_reveal": 0.39653333333333335,
+        "predicted_gain": 0.006207562051713467,
+        "realized_gain": 0.01626667194068432,
+        "brier": 0.16061581671237946,
+        "changed": 0.0832
+      },
+      "full_G_true_alternative_probe": {
+        "accuracy": 0.7128666639328003,
+        "recovery": 0.18963687121868134,
+        "damage": 0.04771159216761589,
+        "after_wait": 0.718666672706604,
+        "after_reveal": 0.7114166617393494,
+        "counts": [
+          1855,
+          3664,
+          4664,
+          4817
+        ],
+        "optional_utility": 0.7091085910797119,
+        "optional_reveal": 0.4158,
+        "predicted_gain": 0.013126340694725513,
+        "realized_gain": 0.016800006851553917,
+        "brier": 0.16013818979263306,
+        "changed": 0.04513333333333333
+      },
+      "full_G_exchange": {
+        "accuracy": 0.7125535011291504,
+        "recovery": 0.18514961004257202,
+        "damage": 0.046114712953567505,
+        "after_wait": 0.7182262539863586,
+        "after_reveal": 0.7111353874206543,
+        "changed": 0.09925930947065353,
+        "singleton": 6.666666666666667e-05
+      },
+      "full_G_permute": {
+        "accuracy": 0.7128288149833679,
+        "recovery": 0.1846165806055069,
+        "damage": 0.0454694889485836,
+        "after_wait": 0.71883624792099,
+        "after_reveal": 0.7113269567489624,
+        "changed": 0.14222529530525208,
+        "singleton": 6.666666666666667e-05
+      },
+      "bce_conditional": {
+        "brier": 0.07128569483757019,
+        "bce": 0.2467242181301117
+      },
+      "bce_F_learned": {
+        "accuracy": 0.7106666564941406,
+        "recovery": 0.18284136056900024,
+        "damage": 0.04780876636505127,
+        "after_wait": 0.7176666855812073,
+        "after_reveal": 0.7089166641235352,
+        "counts": [
+          2646,
+          3404,
+          4597,
+          4353
+        ],
+        "optional_utility": 0.7046319842338562,
+        "optional_reveal": 0.4301333333333333,
+        "predicted_gain": 0.008564300835132599,
+        "realized_gain": 0.014600005000829697,
+        "brier": 0.16352955996990204
+      },
+      "bce_F_uniform": {
+        "accuracy": 0.710266649723053,
+        "recovery": 0.17880654335021973,
+        "damage": 0.04654552415013313,
+        "after_wait": 0.7160000205039978,
+        "after_reveal": 0.7088333368301392,
+        "counts": [
+          2236,
+          3061,
+          4895,
+          4808
+        ],
+        "optional_utility": 0.7043452858924866,
+        "optional_reveal": 0.40546666666666664,
+        "predicted_gain": 0.00264821108430624,
+        "realized_gain": 0.014200005680322647,
+        "brier": 0.16372331976890564,
+        "changed": 0.1306
+      },
+      "bce_F_prior": {
+        "accuracy": 0.7105333209037781,
+        "recovery": 0.1815672069787979,
+        "damage": 0.04742007702589035,
+        "after_wait": 0.7176666855812073,
+        "after_reveal": 0.7087500095367432,
+        "counts": [
+          2515,
+          3465,
+          4564,
+          4456
+        ],
+        "optional_utility": 0.7048866152763367,
+        "optional_reveal": 0.3913333333333333,
+        "predicted_gain": 0.0015535105485469103,
+        "realized_gain": 0.014466672204434872,
+        "brier": 0.16378232836723328,
+        "changed": 0.09353333333333333
+      },
+      "bce_F_true_alternative_probe": {
+        "accuracy": 0.7104666829109192,
+        "recovery": 0.18220429122447968,
+        "damage": 0.04780876636505127,
+        "after_wait": 0.7176666855812073,
+        "after_reveal": 0.7086666822433472,
+        "counts": [
+          2651,
+          3375,
+          4561,
+          4413
+        ],
+        "optional_utility": 0.7045046091079712,
+        "optional_reveal": 0.42286666666666667,
+        "predicted_gain": 0.008652829565107822,
+        "realized_gain": 0.014400006271898746,
+        "brier": 0.16301390528678894,
+        "changed": 0.047266666666666665
+      },
+      "bce_F_exchange": {
+        "accuracy": 0.7103508710861206,
+        "recovery": 0.18044796586036682,
+        "damage": 0.047173887491226196,
+        "after_wait": 0.7176028490066528,
+        "after_reveal": 0.7085378170013428,
+        "changed": 0.11552262306213379,
+        "singleton": 0.0
+      },
+      "bce_F_permute": {
+        "accuracy": 0.7099881768226624,
+        "recovery": 0.17772340774536133,
+        "damage": 0.046455785632133484,
+        "after_wait": 0.7178195714950562,
+        "after_reveal": 0.7080303430557251,
+        "changed": 0.16543260216712952,
+        "singleton": 0.0
+      },
+      "bce_G_learned": {
+        "accuracy": 0.7110666632652283,
+        "recovery": 0.1815672069787979,
+        "damage": 0.04664269834756851,
+        "after_wait": 0.7160000205039978,
+        "after_reveal": 0.7098333239555359,
+        "counts": [
+          2597,
+          3562,
+          4424,
+          4417
+        ],
+        "optional_utility": 0.7094433307647705,
+        "optional_reveal": 0.409,
+        "predicted_gain": 0.010562719777226448,
+        "realized_gain": 0.015000006183981895,
+        "brier": 0.16092422604560852
+      },
+      "bce_G_uniform": {
+        "accuracy": 0.710266649723053,
+        "recovery": 0.18029305338859558,
+        "damage": 0.04722573235630989,
+        "after_wait": 0.715666651725769,
+        "after_reveal": 0.7089166641235352,
+        "counts": [
+          2247,
+          3234,
+          4759,
+          4760
+        ],
+        "optional_utility": 0.7096579670906067,
+        "optional_reveal": 0.3942,
+        "predicted_gain": 0.004942784551531076,
+        "realized_gain": 0.014200005680322647,
+        "brier": 0.1612849235534668,
+        "changed": 0.1212
+      },
+      "bce_G_prior": {
+        "accuracy": 0.7108666896820068,
+        "recovery": 0.18114249408245087,
+        "damage": 0.04673986881971359,
+        "after_wait": 0.7196666598320007,
+        "after_reveal": 0.7086666822433472,
+        "counts": [
+          2539,
+          3583,
+          4445,
+          4433
+        ],
+        "optional_utility": 0.7096632719039917,
+        "optional_reveal": 0.38033333333333336,
+        "predicted_gain": 0.003892099019140005,
+        "realized_gain": 0.01480000652372837,
+        "brier": 0.16133512556552887,
+        "changed": 0.08613333333333334
+      },
+      "bce_G_true_alternative_probe": {
+        "accuracy": 0.7111333608627319,
+        "recovery": 0.18177957832813263,
+        "damage": 0.04664269834756851,
+        "after_wait": 0.7163333296775818,
+        "after_reveal": 0.7098333239555359,
+        "counts": [
+          2624,
+          3532,
+          4389,
+          4455
+        ],
+        "optional_utility": 0.7093719840049744,
+        "optional_reveal": 0.4028,
+        "predicted_gain": 0.010918604210019112,
+        "realized_gain": 0.015066673047840595,
+        "brier": 0.16032519936561584,
+        "changed": 0.048133333333333334
+      },
+      "bce_G_exchange": {
+        "accuracy": 0.7108795046806335,
+        "recovery": 0.17978115379810333,
+        "damage": 0.046098191291093826,
+        "after_wait": 0.7182429432868958,
+        "after_reveal": 0.7090387344360352,
+        "changed": 0.10696796327829361,
+        "singleton": 6.666666666666667e-05
+      },
+      "bce_G_permute": {
+        "accuracy": 0.7106581926345825,
+        "recovery": 0.17922690510749817,
+        "damage": 0.04616718366742134,
+        "after_wait": 0.7179161906242371,
+        "after_reveal": 0.7088436484336853,
+        "changed": 0.15526261925697327,
+        "singleton": 6.666666666666667e-05
+      },
+      "global_rank_conditional": {
+        "brier": 0.07102914899587631,
+        "bce": 0.2454713135957718
+      },
+      "global_rank_F_learned": {
+        "accuracy": 0.7104666829109192,
+        "recovery": 0.18199193477630615,
+        "damage": 0.04771159216761589,
+        "after_wait": 0.7226666808128357,
+        "after_reveal": 0.7074166536331177,
+        "counts": [
+          1058,
+          3378,
+          5714,
+          4850
+        ],
+        "optional_utility": 0.7047886848449707,
+        "optional_reveal": 0.4278,
+        "predicted_gain": 0.008174410089850426,
+        "realized_gain": 0.014400006271898746,
+        "brier": 0.163854718208313
+      },
+      "global_rank_F_uniform": {
+        "accuracy": 0.708133339881897,
+        "recovery": 0.17349755764007568,
+        "damage": 0.04722573235630989,
+        "after_wait": 0.7210000157356262,
+        "after_reveal": 0.7049166560173035,
+        "counts": [
+          604,
+          2554,
+          6295,
+          5547
+        ],
+        "optional_utility": 0.7020766139030457,
+        "optional_reveal": 0.399,
+        "predicted_gain": 0.0012659445637837052,
+        "realized_gain": 0.012066672556102276,
+        "brier": 0.16417868435382843,
+        "changed": 0.1876
+      },
+      "global_rank_F_prior": {
+        "accuracy": 0.7090666890144348,
+        "recovery": 0.17625823616981506,
+        "damage": 0.04712855815887451,
+        "after_wait": 0.721666693687439,
+        "after_reveal": 0.7059166431427002,
+        "counts": [
+          699,
+          3307,
+          5828,
+          5166
+        ],
+        "optional_utility": 0.7029439806938171,
+        "optional_reveal": 0.3856,
+        "predicted_gain": 0.00021101995662320405,
+        "realized_gain": 0.01300000585615635,
+        "brier": 0.1643897145986557,
+        "changed": 0.14586666666666667
+      },
+      "global_rank_F_true_alternative_probe": {
+        "accuracy": 0.7106000185012817,
+        "recovery": 0.1824166476726532,
+        "damage": 0.04771159216761589,
+        "after_wait": 0.7250000238418579,
+        "after_reveal": 0.7070000171661377,
+        "counts": [
+          1232,
+          3464,
+          5604,
+          4700
+        ],
+        "optional_utility": 0.7060186266899109,
+        "optional_reveal": 0.41813333333333336,
+        "predicted_gain": 0.008326632902026176,
+        "realized_gain": 0.014533339068293571,
+        "brier": 0.16330501437187195,
+        "changed": 0.0746
+      },
+      "global_rank_F_exchange": {
+        "accuracy": 0.7091888785362244,
+        "recovery": 0.1785707175731659,
+        "damage": 0.048008594661951065,
+        "after_wait": 0.7216062545776367,
+        "after_reveal": 0.7060845494270325,
+        "changed": 0.1862412691116333,
+        "singleton": 0.0
+      },
+      "global_rank_F_permute": {
+        "accuracy": 0.7089928388595581,
+        "recovery": 0.17689944803714752,
+        "damage": 0.047529540956020355,
+        "after_wait": 0.7209562063217163,
+        "after_reveal": 0.7060019373893738,
+        "changed": 0.23410725593566895,
+        "singleton": 0.0
+      },
+      "global_rank_G_learned": {
+        "accuracy": 0.7089999914169312,
+        "recovery": 0.17689530551433563,
+        "damage": 0.04751724749803543,
+        "after_wait": 0.7173333168029785,
+        "after_reveal": 0.7069166898727417,
+        "counts": [
+          1081,
+          3529,
+          5310,
+          5080
+        ],
+        "optional_utility": 0.7072293162345886,
+        "optional_reveal": 0.4104,
+        "predicted_gain": 0.01062790397554636,
+        "realized_gain": 0.01293333899229765,
+        "brier": 0.16063784062862396
+      },
+      "global_rank_G_uniform": {
+        "accuracy": 0.7081999778747559,
+        "recovery": 0.17434699833393097,
+        "damage": 0.04751724749803543,
+        "after_wait": 0.7226666808128357,
+        "after_reveal": 0.7045833468437195,
+        "counts": [
+          610,
+          2626,
+          6044,
+          5720
+        ],
+        "optional_utility": 0.7056019306182861,
+        "optional_reveal": 0.39313333333333333,
+        "predicted_gain": 0.003765963716432452,
+        "realized_gain": 0.012133339419960976,
+        "brier": 0.1612301766872406,
+        "changed": 0.177
+      },
+      "global_rank_G_prior": {
+        "accuracy": 0.7085333466529846,
+        "recovery": 0.1737099140882492,
+        "damage": 0.04673986881971359,
+        "after_wait": 0.7200000286102295,
+        "after_reveal": 0.7056666612625122,
+        "counts": [
+          696,
+          3355,
+          5631,
+          5318
+        ],
+        "optional_utility": 0.70633864402771,
+        "optional_reveal": 0.3794666666666667,
+        "predicted_gain": 0.002822118578478694,
+        "realized_gain": 0.0124666728079319,
+        "brier": 0.1610926389694214,
+        "changed": 0.13086666666666666
+      },
+      "global_rank_G_true_alternative_probe": {
+        "accuracy": 0.7105333209037781,
+        "recovery": 0.18177957832813263,
+        "damage": 0.04751724749803543,
+        "after_wait": 0.722000002861023,
+        "after_reveal": 0.7076666951179504,
+        "counts": [
+          1266,
+          3574,
+          5272,
+          4888
+        ],
+        "optional_utility": 0.7086499333381653,
+        "optional_reveal": 0.40166666666666667,
+        "predicted_gain": 0.010988472029566765,
+        "realized_gain": 0.014466673135757446,
+        "brier": 0.16033558547496796,
+        "changed": 0.07373333333333333
+      },
+      "global_rank_G_exchange": {
+        "accuracy": 0.708818256855011,
+        "recovery": 0.1766403764486313,
+        "damage": 0.04766558110713959,
+        "after_wait": 0.7187995314598083,
+        "after_reveal": 0.7063229084014893,
+        "changed": 0.16629859805107117,
+        "singleton": 6.666666666666667e-05
+      },
+      "global_rank_G_permute": {
+        "accuracy": 0.7092221975326538,
+        "recovery": 0.1769525408744812,
+        "damage": 0.04721955582499504,
+        "after_wait": 0.7202062010765076,
+        "after_reveal": 0.7064761519432068,
+        "changed": 0.22054925560951233,
+        "singleton": 6.666666666666667e-05
+      },
+      "global_bce_conditional": {
+        "brier": 0.07097375392913818,
+        "bce": 0.24491119384765625
+      },
+      "global_bce_F_learned": {
+        "accuracy": 0.7088666558265686,
+        "recovery": 0.17286047339439392,
+        "damage": 0.045865319669246674,
+        "after_wait": 0.7196666598320007,
+        "after_reveal": 0.706166684627533,
+        "counts": [
+          1393,
+          3570,
+          5073,
+          4964
+        ],
+        "optional_utility": 0.7044273614883423,
+        "optional_reveal": 0.4106,
+        "predicted_gain": 0.005197741556912661,
+        "realized_gain": 0.012800006195902824,
+        "brier": 0.1638036072254181
+      },
+      "global_bce_F_uniform": {
+        "accuracy": 0.7071333527565002,
+        "recovery": 0.1669144183397293,
+        "damage": 0.045670974999666214,
+        "after_wait": 0.7170000076293945,
+        "after_reveal": 0.7046666741371155,
+        "counts": [
+          1085,
+          2903,
+          5637,
+          5375
+        ],
+        "optional_utility": 0.7013439536094666,
+        "optional_reveal": 0.37893333333333334,
+        "predicted_gain": -0.0017639071447774768,
+        "realized_gain": 0.011066671460866928,
+        "brier": 0.16390353441238403,
+        "changed": 0.19453333333333334
+      },
+      "global_bce_F_prior": {
+        "accuracy": 0.7075999975204468,
+        "recovery": 0.1688256561756134,
+        "damage": 0.045865319669246674,
+        "after_wait": 0.718999981880188,
+        "after_reveal": 0.7047500014305115,
+        "counts": [
+          1190,
+          3555,
+          5191,
+          5064
+        ],
+        "optional_utility": 0.7012252807617188,
+        "optional_reveal": 0.3641333333333333,
+        "predicted_gain": -0.0026031031738966703,
+        "realized_gain": 0.011533339507877827,
+        "brier": 0.16397307813167572,
+        "changed": 0.1538
+      },
+      "global_bce_F_true_alternative_probe": {
+        "accuracy": 0.7090666890144348,
+        "recovery": 0.17349755764007568,
+        "damage": 0.045865319669246674,
+        "after_wait": 0.718666672706604,
+        "after_reveal": 0.7066666483879089,
+        "counts": [
+          1469,
+          3613,
+          4992,
+          4926
+        ],
+        "optional_utility": 0.7048639059066772,
+        "optional_reveal": 0.40026666666666666,
+        "predicted_gain": 0.005236063618212938,
+        "realized_gain": 0.01300000585615635,
+        "brier": 0.1634744554758072,
+        "changed": 0.081
+      },
+      "global_bce_F_exchange": {
+        "accuracy": 0.7084728479385376,
+        "recovery": 0.17131441831588745,
+        "damage": 0.04573185369372368,
+        "after_wait": 0.7190896272659302,
+        "after_reveal": 0.7058187127113342,
+        "changed": 0.19160926342010498,
+        "singleton": 0.0
+      },
+      "global_bce_F_permute": {
+        "accuracy": 0.7083342671394348,
+        "recovery": 0.1696622520685196,
+        "damage": 0.045177970081567764,
+        "after_wait": 0.7192329168319702,
+        "after_reveal": 0.7056095600128174,
+        "changed": 0.24962855875492096,
+        "singleton": 0.0
+      },
+      "global_bce_G_learned": {
+        "accuracy": 0.7064666748046875,
+        "recovery": 0.16648970544338226,
+        "damage": 0.04644835367798805,
+        "after_wait": 0.7106666564941406,
+        "after_reveal": 0.7054166793823242,
+        "counts": [
+          1387,
+          3837,
+          4642,
+          5134
+        ],
+        "optional_utility": 0.7054499983787537,
+        "optional_reveal": 0.395,
+        "predicted_gain": 0.00801374576985836,
+        "realized_gain": 0.010400006547570229,
+        "brier": 0.16096438467502594
+      },
+      "global_bce_G_uniform": {
+        "accuracy": 0.7092666625976562,
+        "recovery": 0.1698874533176422,
+        "damage": 0.04392187297344208,
+        "after_wait": 0.7200000286102295,
+        "after_reveal": 0.7065833210945129,
+        "counts": [
+          1084,
+          3084,
+          5378,
+          5454
+        ],
+        "optional_utility": 0.707506000995636,
+        "optional_reveal": 0.37606666666666666,
+        "predicted_gain": 0.0009593580034561455,
+        "realized_gain": 0.013200005516409874,
+        "brier": 0.16141286492347717,
+        "changed": 0.1846
+      },
+      "global_bce_G_prior": {
+        "accuracy": 0.7089999914169312,
+        "recovery": 0.17094925045967102,
+        "damage": 0.044796425849199295,
+        "after_wait": 0.718666672706604,
+        "after_reveal": 0.7065833210945129,
+        "counts": [
+          1233,
+          3691,
+          4865,
+          5211
+        ],
+        "optional_utility": 0.7078433036804199,
+        "optional_reveal": 0.36233333333333334,
+        "predicted_gain": 0.00026831310242414474,
+        "realized_gain": 0.01293333899229765,
+        "brier": 0.1614728569984436,
+        "changed": 0.1432
+      },
+      "global_bce_G_true_alternative_probe": {
+        "accuracy": 0.7077999711036682,
+        "recovery": 0.1707368940114975,
+        "damage": 0.04644835367798805,
+        "after_wait": 0.7136666774749756,
+        "after_reveal": 0.706333339214325,
+        "counts": [
+          1480,
+          3839,
+          4622,
+          5059
+        ],
+        "optional_utility": 0.7061939835548401,
+        "optional_reveal": 0.38726666666666665,
+        "predicted_gain": 0.008205409161746502,
+        "realized_gain": 0.011733339168131351,
+        "brier": 0.16023045778274536,
+        "changed": 0.07933333333333334
+      },
+      "global_bce_G_exchange": {
+        "accuracy": 0.7078555226325989,
+        "recovery": 0.16812264919281006,
+        "damage": 0.04517117142677307,
+        "after_wait": 0.7168295979499817,
+        "after_reveal": 0.7056120038032532,
+        "changed": 0.17689727246761322,
+        "singleton": 6.666666666666667e-05
+      },
+      "global_bce_G_permute": {
+        "accuracy": 0.7084635496139526,
+        "recovery": 0.16906341910362244,
+        "damage": 0.044715430587530136,
+        "after_wait": 0.7166261672973633,
+        "after_reveal": 0.7064228653907776,
+        "changed": 0.2378419041633606,
+        "singleton": 6.666666666666667e-05
+      }
+    },
+    "test": {
+      "random": {
+        "accuracy": 0.70507,
+        "recovery": 0.16497203863751905,
+        "damage": 0.04688594443147327,
+        "after_wait": 0.71175,
+        "after_reveal": 0.7034
+      },
+      "fixed": {
+        "accuracy": 0.7073400020599365,
+        "recovery": 0.1710091531276703,
+        "damage": 0.046346019953489304,
+        "after_wait": 0.714900016784668,
+        "after_reveal": 0.7054499983787537
+      },
+      "stop": {
+        "accuracy": 0.6852800250053406,
+        "recovery": 0.0,
+        "damage": 0.0,
+        "after_wait": 0.6917999982833862,
+        "after_reveal": 0.683650016784668
+      },
+      "direct": {
+        "accuracy": 0.7057600021362305,
+        "recovery": 0.16942043602466583,
+        "damage": 0.04792201891541481,
+        "after_wait": 0.713100016117096,
+        "after_reveal": 0.7039250135421753,
+        "counts": [
+          8429,
+          9186,
+          18364,
+          14021
+        ],
+        "optional_utility": 0.699524462223053,
+        "optional_reveal": 0.55354,
+        "predicted_gain": 0.025461191311478615,
+        "realized_gain": 0.010480006225407124,
+        "brier": 0.16700565814971924
+      },
+      "direct_uniform_input": {
+        "accuracy": 0.7059199810028076,
+        "recovery": 0.16872140765190125,
+        "damage": 0.04736749827861786,
+        "after_wait": 0.7146000266075134,
+        "after_reveal": 0.7037500143051147,
+        "counts": [
+          7968,
+          9296,
+          18116,
+          14620
+        ],
+        "optional_utility": 0.7005027532577515,
+        "optional_reveal": 0.53972,
+        "predicted_gain": 0.022920526564121246,
+        "realized_gain": 0.010640006512403488,
+        "brier": 0.16666100919246674,
+        "changed": 0.05122
+      },
+      "concat_learned": {
+        "accuracy": 0.7096800208091736,
+        "recovery": 0.17927046120166779,
+        "damage": 0.046725425869226456,
+        "after_wait": 0.71670001745224,
+        "after_reveal": 0.707925021648407,
+        "counts": [
+          14769,
+          8913,
+          9223,
+          17095
+        ],
+        "optional_utility": 0.7014871835708618,
+        "optional_reveal": 0.42328,
+        "predicted_gain": 0.0007225190638564527,
+        "realized_gain": 0.014400007203221321,
+        "brier": 0.1679019182920456
+      },
+      "concat_learned_uniform_input": {
+        "accuracy": 0.7094600200653076,
+        "recovery": 0.1788891702890396,
+        "damage": 0.046871352940797806,
+        "after_wait": 0.7177000045776367,
+        "after_reveal": 0.7074000239372253,
+        "counts": [
+          14444,
+          9235,
+          9482,
+          16839
+        ],
+        "optional_utility": 0.7027109265327454,
+        "optional_reveal": 0.3989,
+        "predicted_gain": -0.009577770717442036,
+        "realized_gain": 0.014180007390677929,
+        "brier": 0.1693873107433319,
+        "changed": 0.09616
+      },
+      "concat_uniform": {
+        "accuracy": 0.7101200222969055,
+        "recovery": 0.1785714328289032,
+        "damage": 0.0457623153924942,
+        "after_wait": 0.7170000076293945,
+        "after_reveal": 0.7084000110626221,
+        "counts": [
+          14226,
+          9182,
+          9064,
+          17528
+        ],
+        "optional_utility": 0.7027769684791565,
+        "optional_reveal": 0.4163,
+        "predicted_gain": -0.0020229103974997997,
+        "realized_gain": 0.01484000775963068,
+        "brier": 0.167835995554924,
+        "changed": 0.22128
+      },
+      "full_conditional": {
+        "brier": 0.07044941931962967,
+        "bce": 0.24562880396842957
+      },
+      "full_F_learned": {
+        "accuracy": 0.7079200148582458,
+        "recovery": 0.17628368735313416,
+        "damage": 0.04792201891541481,
+        "after_wait": 0.7171000242233276,
+        "after_reveal": 0.7056249976158142,
+        "counts": [
+          5668,
+          11085,
+          17000,
+          16247
+        ],
+        "optional_utility": 0.7036494016647339,
+        "optional_reveal": 0.43906,
+        "predicted_gain": 0.010926373302936554,
+        "realized_gain": 0.01264000590890646,
+        "brier": 0.16589325666427612
+      },
+      "full_F_uniform": {
+        "accuracy": 0.7083200216293335,
+        "recovery": 0.174186572432518,
+        "damage": 0.046375203877687454,
+        "after_wait": 0.717199981212616,
+        "after_reveal": 0.7060999870300293,
+        "counts": [
+          4918,
+          9779,
+          17819,
+          17484
+        ],
+        "optional_utility": 0.703045129776001,
+        "optional_reveal": 0.40948,
+        "predicted_gain": 0.00436481973156333,
+        "realized_gain": 0.013040007092058659,
+        "brier": 0.16554374992847443,
+        "changed": 0.12208
+      },
+      "full_F_prior": {
+        "accuracy": 0.7084599733352661,
+        "recovery": 0.17577528953552246,
+        "damage": 0.046900536864995956,
+        "after_wait": 0.7175999879837036,
+        "after_reveal": 0.7061750292778015,
+        "counts": [
+          5431,
+          11363,
+          16721,
+          16485
+        ],
+        "optional_utility": 0.7035265564918518,
+        "optional_reveal": 0.39934,
+        "predicted_gain": 0.0037463947664946318,
+        "realized_gain": 0.013180007226765156,
+        "brier": 0.16561639308929443,
+        "changed": 0.09136
+      },
+      "full_F_true_alternative_probe": {
+        "accuracy": 0.7089400291442871,
+        "recovery": 0.17952466011047363,
+        "damage": 0.04792201891541481,
+        "after_wait": 0.7181000113487244,
+        "after_reveal": 0.7066500186920166,
+        "counts": [
+          5802,
+          11315,
+          16819,
+          16064
+        ],
+        "optional_utility": 0.705504834651947,
+        "optional_reveal": 0.4315,
+        "predicted_gain": 0.011012669652700424,
+        "realized_gain": 0.013660007156431675,
+        "brier": 0.1652406007051468,
+        "changed": 0.0474
+      },
+      "full_F_exchange": {
+        "accuracy": 0.7076718807220459,
+        "recovery": 0.17439046502113342,
+        "damage": 0.04741453751921654,
+        "after_wait": 0.7165625095367432,
+        "after_reveal": 0.7054492235183716,
+        "changed": 0.11246856302022934,
+        "singleton": 0.0
+      },
+      "full_F_permute": {
+        "accuracy": 0.7077667713165283,
+        "recovery": 0.17369525134563446,
+        "damage": 0.04695691540837288,
+        "after_wait": 0.7169615030288696,
+        "after_reveal": 0.7054680585861206,
+        "changed": 0.15032276511192322,
+        "singleton": 0.0
+      },
+      "full_G_learned": {
+        "accuracy": 0.7090399861335754,
+        "recovery": 0.17799949645996094,
+        "damage": 0.04707564786076546,
+        "after_wait": 0.7174000144004822,
+        "after_reveal": 0.7069500088691711,
+        "counts": [
+          5869,
+          11933,
+          16152,
+          16046
+        ],
+        "optional_utility": 0.7062245607376099,
+        "optional_reveal": 0.41554,
+        "predicted_gain": 0.012883913703262806,
+        "realized_gain": 0.013760006986558437,
+        "brier": 0.1630808562040329
+      },
+      "full_G_uniform": {
+        "accuracy": 0.7083600163459778,
+        "recovery": 0.17405948042869568,
+        "damage": 0.04625846445560455,
+        "after_wait": 0.7177000045776367,
+        "after_reveal": 0.7060250043869019,
+        "counts": [
+          5130,
+          10338,
+          17278,
+          17254
+        ],
+        "optional_utility": 0.7055322527885437,
+        "optional_reveal": 0.40278,
+        "predicted_gain": 0.006807683501392603,
+        "realized_gain": 0.013080007396638393,
+        "brier": 0.16321520507335663,
+        "changed": 0.1196
+      },
+      "full_G_prior": {
+        "accuracy": 0.7084599733352661,
+        "recovery": 0.17545755207538605,
+        "damage": 0.046754609793424606,
+        "after_wait": 0.7174999713897705,
+        "after_reveal": 0.7062000036239624,
+        "counts": [
+          5650,
+          11748,
+          16239,
+          16363
+        ],
+        "optional_utility": 0.7058783769607544,
+        "optional_reveal": 0.39216,
+        "predicted_gain": 0.0061172363348305225,
+        "realized_gain": 0.013180007226765156,
+        "brier": 0.16343218088150024,
+        "changed": 0.0856
+      },
+      "full_G_true_alternative_probe": {
+        "accuracy": 0.7093799710273743,
+        "recovery": 0.1790798157453537,
+        "damage": 0.04707564786076546,
+        "after_wait": 0.7182000279426575,
+        "after_reveal": 0.7071750164031982,
+        "counts": [
+          6049,
+          11987,
+          16107,
+          15857
+        ],
+        "optional_utility": 0.7072399854660034,
+        "optional_reveal": 0.412,
+        "predicted_gain": 0.013366742990911007,
+        "realized_gain": 0.014100007712841034,
+        "brier": 0.16269958019256592,
+        "changed": 0.04676
+      },
+      "full_G_exchange": {
+        "accuracy": 0.7079072594642639,
+        "recovery": 0.17480416595935822,
+        "damage": 0.04726102203130722,
+        "after_wait": 0.7171985507011414,
+        "after_reveal": 0.7055844664573669,
+        "changed": 0.10430395603179932,
+        "singleton": 0.0
+      },
+      "full_G_permute": {
+        "accuracy": 0.7078041434288025,
+        "recovery": 0.1733546257019043,
+        "damage": 0.0467459037899971,
+        "after_wait": 0.7177495360374451,
+        "after_reveal": 0.7053177952766418,
+        "changed": 0.14548474550247192,
+        "singleton": 0.0
+      },
+      "bce_conditional": {
+        "brier": 0.07038891315460205,
+        "bce": 0.2449004352092743
+      },
+      "bce_F_learned": {
+        "accuracy": 0.7085400223731995,
+        "recovery": 0.17749109864234924,
+        "damage": 0.04757179692387581,
+        "after_wait": 0.720300018787384,
+        "after_reveal": 0.7056000232696533,
+        "counts": [
+          8548,
+          10950,
+          15575,
+          14927
+        ],
+        "optional_utility": 0.7036775946617126,
+        "optional_reveal": 0.42224,
+        "predicted_gain": 0.008565395139157772,
+        "realized_gain": 0.01326000690460205,
+        "brier": 0.1653657853603363
+      },
+      "bce_F_uniform": {
+        "accuracy": 0.7074599862098694,
+        "recovery": 0.17431367933750153,
+        "damage": 0.04768853634595871,
+        "after_wait": 0.7178999781608582,
+        "after_reveal": 0.7048500180244446,
+        "counts": [
+          7398,
+          9810,
+          16542,
+          16250
+        ],
+        "optional_utility": 0.7019537687301636,
+        "optional_reveal": 0.39662,
+        "predicted_gain": 0.0024534708354622126,
+        "realized_gain": 0.012180006131529808,
+        "brier": 0.16524295508861542,
+        "changed": 0.13292
+      },
+      "bce_F_prior": {
+        "accuracy": 0.7077800035476685,
+        "recovery": 0.17558464407920837,
+        "damage": 0.04780527576804161,
+        "after_wait": 0.7179999947547913,
+        "after_reveal": 0.7052249908447266,
+        "counts": [
+          8230,
+          11070,
+          15527,
+          15173
+        ],
+        "optional_utility": 0.7026857733726501,
+        "optional_reveal": 0.37942,
+        "predicted_gain": 0.001323483302257955,
+        "realized_gain": 0.012500005774199963,
+        "brier": 0.16520030796527863,
+        "changed": 0.09822
+      },
+      "bce_F_true_alternative_probe": {
+        "accuracy": 0.7090799808502197,
+        "recovery": 0.17920690774917603,
+        "damage": 0.04757179692387581,
+        "after_wait": 0.7200999855995178,
+        "after_reveal": 0.7063249945640564,
+        "counts": [
+          8656,
+          11068,
+          15352,
+          14924
+        ],
+        "optional_utility": 0.7050328850746155,
+        "optional_reveal": 0.4147,
+        "predicted_gain": 0.008623906411230564,
+        "realized_gain": 0.013800007291138172,
+        "brier": 0.16489455103874207,
+        "changed": 0.05294
+      },
+      "bce_F_exchange": {
+        "accuracy": 0.7074691653251648,
+        "recovery": 0.17467834055423737,
+        "damage": 0.047842685133218765,
+        "after_wait": 0.7175225019454956,
+        "after_reveal": 0.7049557566642761,
+        "changed": 0.12441175431013107,
+        "singleton": 0.0
+      },
+      "bce_F_permute": {
+        "accuracy": 0.7071629166603088,
+        "recovery": 0.1734645813703537,
+        "damage": 0.04773206636309624,
+        "after_wait": 0.718085527420044,
+        "after_reveal": 0.7044322490692139,
+        "changed": 0.16892212629318237,
+        "singleton": 0.0
+      },
+      "bce_G_learned": {
+        "accuracy": 0.7088800072669983,
+        "recovery": 0.1790798157453537,
+        "damage": 0.04780527576804161,
+        "after_wait": 0.7213000059127808,
+        "after_reveal": 0.7057750225067139,
+        "counts": [
+          8612,
+          11542,
+          14901,
+          14945
+        ],
+        "optional_utility": 0.7062397599220276,
+        "optional_reveal": 0.40402,
+        "predicted_gain": 0.010713586583733559,
+        "realized_gain": 0.013600007630884647,
+        "brier": 0.16291917860507965
+      },
+      "bce_G_uniform": {
+        "accuracy": 0.7078999876976013,
+        "recovery": 0.17558464407920837,
+        "damage": 0.04763016477227211,
+        "after_wait": 0.7206000089645386,
+        "after_reveal": 0.7047250270843506,
+        "counts": [
+          7571,
+          10210,
+          16143,
+          16076
+        ],
+        "optional_utility": 0.7051219344139099,
+        "optional_reveal": 0.3918,
+        "predicted_gain": 0.004919655621051788,
+        "realized_gain": 0.012620005756616592,
+        "brier": 0.1629096418619156,
+        "changed": 0.12492
+      },
+      "bce_G_prior": {
+        "accuracy": 0.7082399725914001,
+        "recovery": 0.17679207026958466,
+        "damage": 0.04768853634595871,
+        "after_wait": 0.7204999923706055,
+        "after_reveal": 0.70517498254776,
+        "counts": [
+          8341,
+          11459,
+          15105,
+          15095
+        ],
+        "optional_utility": 0.7056061625480652,
+        "optional_reveal": 0.37538,
+        "predicted_gain": 0.0037824846804142,
+        "realized_gain": 0.012960007414221764,
+        "brier": 0.16287857294082642,
+        "changed": 0.0915
+      },
+      "bce_G_true_alternative_probe": {
+        "accuracy": 0.70933997631073,
+        "recovery": 0.18054144084453583,
+        "damage": 0.04780527576804161,
+        "after_wait": 0.7218000292778015,
+        "after_reveal": 0.7062249779701233,
+        "counts": [
+          8694,
+          11586,
+          14734,
+          14986
+        ],
+        "optional_utility": 0.7075374722480774,
+        "optional_reveal": 0.40024,
+        "predicted_gain": 0.011145826429128647,
+        "realized_gain": 0.0140600074082613,
+        "brier": 0.16251307725906372,
+        "changed": 0.05218
+      },
+      "bce_G_exchange": {
+        "accuracy": 0.7080261707305908,
+        "recovery": 0.17602938413619995,
+        "damage": 0.047650355845689774,
+        "after_wait": 0.719229519367218,
+        "after_reveal": 0.7052252888679504,
+        "changed": 0.11418356746435165,
+        "singleton": 0.0
+      },
+      "bce_G_permute": {
+        "accuracy": 0.7074602842330933,
+        "recovery": 0.17421062290668488,
+        "damage": 0.04764072224497795,
+        "after_wait": 0.7194175124168396,
+        "after_reveal": 0.7044709920883179,
+        "changed": 0.16004152595996857,
+        "singleton": 0.0
+      },
+      "global_rank_conditional": {
+        "brier": 0.07046199589967728,
+        "bce": 0.24485349655151367
+      },
+      "global_rank_F_learned": {
+        "accuracy": 0.7071800231933594,
+        "recovery": 0.1736781895160675,
+        "damage": 0.04780527576804161,
+        "after_wait": 0.7128999829292297,
+        "after_reveal": 0.7057499885559082,
+        "counts": [
+          3683,
+          11042,
+          19196,
+          16079
+        ],
+        "optional_utility": 0.7022831439971924,
+        "optional_reveal": 0.42168,
+        "predicted_gain": 0.008315009996294975,
+        "realized_gain": 0.011900005862116814,
+        "brier": 0.16585814952850342
+      },
+      "global_rank_F_uniform": {
+        "accuracy": 0.7072200179100037,
+        "recovery": 0.1715175360441208,
+        "damage": 0.046754609793424606,
+        "after_wait": 0.7135999798774719,
+        "after_reveal": 0.7056249976158142,
+        "counts": [
+          1972,
+          8329,
+          21227,
+          18472
+        ],
+        "optional_utility": 0.7015171647071838,
+        "optional_reveal": 0.39228,
+        "predicted_gain": 0.00115399737842381,
+        "realized_gain": 0.011940006166696548,
+        "brier": 0.16561216115951538,
+        "changed": 0.19036
+      },
+      "global_rank_F_prior": {
+        "accuracy": 0.7070000171661377,
+        "recovery": 0.17037366330623627,
+        "damage": 0.046550314873456955,
+        "after_wait": 0.7134000062942505,
+        "after_reveal": 0.7053999900817871,
+        "counts": [
+          2272,
+          10811,
+          19830,
+          17087
+        ],
+        "optional_utility": 0.7022165656089783,
+        "optional_reveal": 0.37434,
+        "predicted_gain": 8.488542516715825e-05,
+        "realized_gain": 0.011720006354153156,
+        "brier": 0.1655905693769455,
+        "changed": 0.1497
+      },
+      "global_rank_F_true_alternative_probe": {
+        "accuracy": 0.7080000042915344,
+        "recovery": 0.17628368735313416,
+        "damage": 0.04780527576804161,
+        "after_wait": 0.7134000062942505,
+        "after_reveal": 0.7066500186920166,
+        "counts": [
+          4339,
+          11389,
+          18618,
+          15654
+        ],
+        "optional_utility": 0.7035951614379883,
+        "optional_reveal": 0.41248,
+        "predicted_gain": 0.008612181060016155,
+        "realized_gain": 0.01272000651806593,
+        "brier": 0.16522978246212006,
+        "changed": 0.07692
+      },
+      "global_rank_F_exchange": {
+        "accuracy": 0.7067984938621521,
+        "recovery": 0.17086480557918549,
+        "damage": 0.04706985875964165,
+        "after_wait": 0.7136415243148804,
+        "after_reveal": 0.7050877213478088,
+        "changed": 0.19119693338871002,
+        "singleton": 0.0
+      },
+      "global_rank_F_permute": {
+        "accuracy": 0.7071502208709717,
+        "recovery": 0.1711336076259613,
+        "damage": 0.046679940074682236,
+        "after_wait": 0.7147255539894104,
+        "after_reveal": 0.705256462097168,
+        "changed": 0.2351229041814804,
+        "singleton": 0.0
+      },
+      "global_rank_G_learned": {
+        "accuracy": 0.7072399854660034,
+        "recovery": 0.1726614087820053,
+        "damage": 0.04725075885653496,
+        "after_wait": 0.7146000266075134,
+        "after_reveal": 0.7053999900817871,
+        "counts": [
+          3748,
+          11461,
+          18011,
+          16780
+        ],
+        "optional_utility": 0.7046059370040894,
+        "optional_reveal": 0.4034,
+        "predicted_gain": 0.010957134887576103,
+        "realized_gain": 0.01196000725030899,
+        "brier": 0.16302229464054108
+      },
+      "global_rank_G_uniform": {
+        "accuracy": 0.7071200013160706,
+        "recovery": 0.17113624513149261,
+        "damage": 0.046725425869226456,
+        "after_wait": 0.7142000198364258,
+        "after_reveal": 0.7053499817848206,
+        "counts": [
+          1992,
+          8608,
+          20634,
+          18766
+        ],
+        "optional_utility": 0.7045449018478394,
+        "optional_reveal": 0.3895,
+        "predicted_gain": 0.0038527837023139,
+        "realized_gain": 0.011840006336569786,
+        "brier": 0.16343900561332703,
+        "changed": 0.181
+      },
+      "global_rank_G_prior": {
+        "accuracy": 0.7067199945449829,
+        "recovery": 0.16954752802848816,
+        "damage": 0.046579498797655106,
+        "after_wait": 0.7132999897003174,
+        "after_reveal": 0.7050750255584717,
+        "counts": [
+          2352,
+          10901,
+          19203,
+          17544
+        ],
+        "optional_utility": 0.7042627334594727,
+        "optional_reveal": 0.37172,
+        "predicted_gain": 0.002829349599778652,
+        "realized_gain": 0.011440006084740162,
+        "brier": 0.16334863007068634,
+        "changed": 0.14144
+      },
+      "global_rank_G_true_alternative_probe": {
+        "accuracy": 0.7084000110626221,
+        "recovery": 0.17634722590446472,
+        "damage": 0.04725075885653496,
+        "after_wait": 0.7157999873161316,
+        "after_reveal": 0.7065500020980835,
+        "counts": [
+          4452,
+          11712,
+          17646,
+          16190
+        ],
+        "optional_utility": 0.705950140953064,
+        "optional_reveal": 0.39698,
+        "predicted_gain": 0.01159672997891903,
+        "realized_gain": 0.013120005838572979,
+        "brier": 0.16264671087265015,
+        "changed": 0.0757
+      },
+      "global_rank_G_exchange": {
+        "accuracy": 0.7068884968757629,
+        "recovery": 0.17063158750534058,
+        "damage": 0.046831414103507996,
+        "after_wait": 0.7140655517578125,
+        "after_reveal": 0.7050942778587341,
+        "changed": 0.17434753477573395,
+        "singleton": 0.0
+      },
+      "global_rank_G_permute": {
+        "accuracy": 0.7069032788276672,
+        "recovery": 0.1704326570034027,
+        "damage": 0.04671846702694893,
+        "after_wait": 0.7147665023803711,
+        "after_reveal": 0.7049375772476196,
+        "changed": 0.22555050253868103,
+        "singleton": 0.0
+      },
+      "global_bce_conditional": {
+        "brier": 0.07039535790681839,
+        "bce": 0.2443942129611969
+      },
+      "global_bce_F_learned": {
+        "accuracy": 0.7070599794387817,
+        "recovery": 0.17228011786937714,
+        "damage": 0.04733831435441971,
+        "after_wait": 0.7128999829292297,
+        "after_reveal": 0.7056000232696533,
+        "counts": [
+          4549,
+          11872,
+          17056,
+          16523
+        ],
+        "optional_utility": 0.702445924282074,
+        "optional_reveal": 0.4034,
+        "predicted_gain": 0.0052322749979794025,
+        "realized_gain": 0.011780005879700184,
+        "brier": 0.1656002402305603
+      },
+      "global_bce_F_uniform": {
+        "accuracy": 0.7077400088310242,
+        "recovery": 0.1687849462032318,
+        "damage": 0.044740837067365646,
+        "after_wait": 0.7113999724388123,
+        "after_reveal": 0.7068250179290771,
+        "counts": [
+          3496,
+          9447,
+          19061,
+          17996
+        ],
+        "optional_utility": 0.7021921277046204,
+        "optional_reveal": 0.37078,
+        "predicted_gain": -0.0019171215826645494,
+        "realized_gain": 0.012460006400942802,
+        "brier": 0.1655752807855606,
+        "changed": 0.19424
+      },
+      "global_bce_F_prior": {
+        "accuracy": 0.7074000239372253,
+        "recovery": 0.16961108148097992,
+        "damage": 0.04561639204621315,
+        "after_wait": 0.711899995803833,
+        "after_reveal": 0.7062749862670898,
+        "counts": [
+          3923,
+          11525,
+          17509,
+          17043
+        ],
+        "optional_utility": 0.7020353674888611,
+        "optional_reveal": 0.35446,
+        "predicted_gain": -0.0027825129218399525,
+        "realized_gain": 0.012120005674660206,
+        "brier": 0.1654110997915268,
+        "changed": 0.15674
+      },
+      "global_bce_F_true_alternative_probe": {
+        "accuracy": 0.7069600224494934,
+        "recovery": 0.17196238040924072,
+        "damage": 0.04733831435441971,
+        "after_wait": 0.7139999866485596,
+        "after_reveal": 0.7052000164985657,
+        "counts": [
+          5011,
+          12092,
+          16514,
+          16383
+        ],
+        "optional_utility": 0.7035149335861206,
+        "optional_reveal": 0.3945,
+        "predicted_gain": 0.005452823359519243,
+        "realized_gain": 0.011680006049573421,
+        "brier": 0.16505225002765656,
+        "changed": 0.08526
+      },
+      "global_bce_F_exchange": {
+        "accuracy": 0.7063397765159607,
+        "recovery": 0.16759586334228516,
+        "damage": 0.04623808339238167,
+        "after_wait": 0.7123284935951233,
+        "after_reveal": 0.7048425078392029,
+        "changed": 0.19791533052921295,
+        "singleton": 0.0
+      },
+      "global_bce_F_permute": {
+        "accuracy": 0.7062417268753052,
+        "recovery": 0.16696800291538239,
+        "damage": 0.04609273374080658,
+        "after_wait": 0.7129485607147217,
+        "after_reveal": 0.7045650482177734,
+        "changed": 0.2506687045097351,
+        "singleton": 0.0
+      },
+      "global_bce_G_learned": {
+        "accuracy": 0.707859992980957,
+        "recovery": 0.1736781895160675,
+        "damage": 0.046812981367111206,
+        "after_wait": 0.7161999940872192,
+        "after_reveal": 0.7057750225067139,
+        "counts": [
+          4481,
+          12653,
+          15875,
+          16991
+        ],
+        "optional_utility": 0.7049627900123596,
+        "optional_reveal": 0.38772,
+        "predicted_gain": 0.008211604319512844,
+        "realized_gain": 0.012580006383359432,
+        "brier": 0.16260668635368347
+      },
+      "global_bce_G_uniform": {
+        "accuracy": 0.7071200013160706,
+        "recovery": 0.1674504280090332,
+        "damage": 0.04503268748521805,
+        "after_wait": 0.7139999866485596,
+        "after_reveal": 0.7053999900817871,
+        "counts": [
+          3541,
+          9923,
+          18502,
+          18034
+        ],
+        "optional_utility": 0.7044033408164978,
+        "optional_reveal": 0.37166,
+        "predicted_gain": 0.0009893887909129262,
+        "realized_gain": 0.011840006336569786,
+        "brier": 0.16293752193450928,
+        "changed": 0.19006
+      },
+      "global_bce_G_prior": {
+        "accuracy": 0.7071800231933594,
+        "recovery": 0.1694839894771576,
+        "damage": 0.0458790585398674,
+        "after_wait": 0.7142999768257141,
+        "after_reveal": 0.7053999900817871,
+        "counts": [
+          4024,
+          11932,
+          16764,
+          17280
+        ],
+        "optional_utility": 0.7048497796058655,
+        "optional_reveal": 0.35502,
+        "predicted_gain": 0.0002023738343268633,
+        "realized_gain": 0.011900005862116814,
+        "brier": 0.16309182345867157,
+        "changed": 0.14902
+      },
+      "global_bce_G_true_alternative_probe": {
+        "accuracy": 0.707539975643158,
+        "recovery": 0.1726614087820053,
+        "damage": 0.046812981367111206,
+        "after_wait": 0.7148000001907349,
+        "after_reveal": 0.7057250142097473,
+        "counts": [
+          5032,
+          12747,
+          15468,
+          16753
+        ],
+        "optional_utility": 0.7053754925727844,
+        "optional_reveal": 0.38044,
+        "predicted_gain": 0.008718708530068398,
+        "realized_gain": 0.012260005809366703,
+        "brier": 0.16214619576931,
+        "changed": 0.08412
+      },
+      "global_bce_G_exchange": {
+        "accuracy": 0.7064683437347412,
+        "recovery": 0.16793140769004822,
+        "damage": 0.046204518526792526,
+        "after_wait": 0.7141125202178955,
+        "after_reveal": 0.7045572996139526,
+        "changed": 0.18529613316059113,
+        "singleton": 0.0
+      },
+      "global_bce_G_permute": {
+        "accuracy": 0.7062610983848572,
+        "recovery": 0.1672133058309555,
+        "damage": 0.046177078038454056,
+        "after_wait": 0.7137945294380188,
+        "after_reveal": 0.7043777704238892,
+        "changed": 0.24257010221481323,
+        "singleton": 0.0
+      }
+    }
+  },
+  "seconds": 729.438376583
+}

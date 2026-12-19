@@ -1,0 +1,6888 @@
+{
+  "seed": 208,
+  "fits": {
+    "D": {
+      "depth_validation": 0.4757513502216339,
+      "root_validation": 0.335023246383667
+    },
+    "G": {
+      "depth_validation": 0.660955043373108,
+      "root_validation": 0.5333664045333862
+    },
+    "F": {
+      "depth_validation": 0.6699849360275268,
+      "root_validation": 0.5476490534305573
+    },
+    "V": {
+      "depth_validation": 0.46954855262756345,
+      "root_validation": 0.3248038522720337
+    },
+    "J": {
+      "depth_validation": 0.5688936345767975,
+      "root_validation": 0.4345504012107849
+    }
+  },
+  "student_seconds": 252.83403845800012,
+  "observer_seconds": 206.0445547500001,
+  "student_accuracy": [
+    0.6563,
+    0.6677,
+    0.6738,
+    0.6747,
+    0.6806,
+    0.6856,
+    0.6904,
+    0.6919,
+    0.7003,
+    0.6981,
+    0.6866,
+    0.6971,
+    0.7015,
+    0.7016,
+    0.6976,
+    0.6982
+  ],
+  "student_brier": [
+    0.04633039616609374,
+    0.046558391058029246,
+    0.043916094685879904,
+    0.043733930717368,
+    0.043043468022201735,
+    0.042867563158645164,
+    0.043683474103866554,
+    0.04346060269541853,
+    0.04240997750900637,
+    0.04249260513747756,
+    0.04209908485326906,
+    0.04107962512183638,
+    0.04080455885068379,
+    0.040779514107576506,
+    0.04126457473238604,
+    0.04113321829952316
+  ],
+  "diagnostics": {
+    "D": {
+      "brier_root": 0.17020218074321747,
+      "brier_depth": 0.16099809110164642,
+      "brier_visited": 0.1624593287706375,
+      "categorical_nll": 1.1939254999160767,
+      "alternative_nll": 2.1972241401672363,
+      "alternative_top1": 0.10082838773491593,
+      "error_states": 16176
+    },
+    "G": {
+      "brier_root": 0.1630464345216751,
+      "brier_depth": 0.15456049144268036,
+      "brier_visited": 0.15978828072547913,
+      "categorical_nll": 0.8567113876342773,
+      "alternative_nll": 1.2048494815826416,
+      "alternative_top1": 0.5603363006923838,
+      "error_states": 16176
+    },
+    "F": {
+      "brier_root": 0.16977649927139282,
+      "brier_depth": 0.16037535667419434,
+      "brier_visited": 0.16085895895957947,
+      "categorical_nll": 0.8734360337257385,
+      "alternative_nll": 1.2129369974136353,
+      "alternative_top1": 0.5525469831849654,
+      "error_states": 16176
+    },
+    "V": {
+      "brier_root": 0.1640230417251587,
+      "brier_depth": 0.15564973652362823,
+      "brier_visited": 0.16023167967796326,
+      "categorical_nll": 0.90547114610672,
+      "alternative_nll": 1.3511465787887573,
+      "alternative_top1": 0.540986646884273,
+      "error_states": 16176
+    },
+    "J-direct": {
+      "brier_root": 0.17160233855247498,
+      "brier_depth": 0.16134384274482727,
+      "brier_visited": 0.16598547995090485,
+      "categorical_nll": 0.870610237121582,
+      "alternative_nll": 1.199950933456421,
+      "alternative_top1": 0.5622527200791295,
+      "error_states": 16176
+    },
+    "J-gather": {
+      "brier_root": 0.16406501829624176,
+      "brier_depth": 0.15677492320537567,
+      "brier_visited": 0.16065429151058197,
+      "categorical_nll": 0.8596020340919495,
+      "alternative_nll": 1.199950933456421,
+      "alternative_top1": 0.5622527200791295,
+      "error_states": 16176
+    }
+  },
+  "stress": {
+    "J-direct": {
+      "brier": 0.23646047711372375,
+      "utility": 0.47756639668810724,
+      "n": 2410
+    },
+    "J-gather": {
+      "brier": 0.18657347559928894,
+      "utility": 0.5059149464468676,
+      "n": 2410
+    },
+    "F": {
+      "brier": 0.1928415447473526,
+      "utility": 0.5035435772844865,
+      "n": 2410
+    },
+    "G": {
+      "brier": 0.18577055633068085,
+      "utility": 0.5056618344900488,
+      "n": 2410
+    },
+    "direct_top_two": {
+      "brier": 0.19015927612781525,
+      "utility": 0.4994315438362851,
+      "n": 2410
+    }
+  },
+  "second_matched": {
+    "n": 2232,
+    "chosen": 0.6137992739677429,
+    "random": 0.6076762246117084
+  },
+  "shuffle": {
+    "F_Learned_permuted": {
+      "changed": 0.1706300000000001,
+      "singleton": 0.0
+    },
+    "F_Learned_exchanged": {
+      "changed": 0.12426459999999995,
+      "singleton": 2.0000000000000025e-05
+    },
+    "G_Learned_permuted": {
+      "changed": 0.16561959999999998,
+      "singleton": 0.0
+    },
+    "G_Learned_exchanged": {
+      "changed": 0.11512099999999999,
+      "singleton": 0.0
+    }
+  },
+  "gains": {
+    "D": {
+      "predicted_gain": [
+        0.029966115951538086,
+        0.05139797925949097,
+        0.04823870211839676,
+        0.04590320587158203,
+        0.0411188006401062
+      ],
+      "observed_gain": [
+        0.019417690113186836,
+        0.03580860048532486,
+        0.03245852515101433,
+        0.0428670272231102,
+        0.04033474251627922
+      ]
+    },
+    "G": {
+      "predicted_gain": [
+        0.01390056312084198,
+        0.010802600532770157,
+        0.035537239164114,
+        0.012298221699893475,
+        0.0013834494166076183
+      ],
+      "observed_gain": [
+        0.022288892418146133,
+        0.030110079795122147,
+        0.03511893376708031,
+        0.045563582330942154,
+        0.04114736616611481
+      ]
+    },
+    "F": {
+      "predicted_gain": [
+        0.040449947118759155,
+        0.06053019315004349,
+        0.025248046964406967,
+        0.04733648896217346,
+        0.06451472640037537
+      ],
+      "observed_gain": [
+        0.022796066477894783,
+        0.02834722027182579,
+        0.030790477991104126,
+        0.03865247964859009,
+        0.03433442488312721
+      ]
+    },
+    "V": {
+      "predicted_gain": [
+        0.01807396300137043,
+        0.04958000034093857,
+        0.05362394452095032,
+        0.06016923859715462,
+        0.04282449930906296
+      ],
+      "observed_gain": [
+        0.023217935115098953,
+        0.03162909299135208,
+        0.0297982357442379,
+        0.03583918884396553,
+        0.03888392075896263
+      ]
+    },
+    "J-direct": {
+      "predicted_gain": [
+        0.0010791067034006119,
+        0.019684281200170517,
+        0.024573227390646935,
+        0.01606178469955921,
+        0.012918708845973015
+      ],
+      "observed_gain": [
+        0.019493775442242622,
+        0.031547483056783676,
+        0.031121691688895226,
+        0.04117656871676445,
+        0.03953443840146065
+      ]
+    },
+    "J-gather": {
+      "predicted_gain": [
+        0.02646331489086151,
+        0.046160005033016205,
+        0.05369063839316368,
+        0.04102058336138725,
+        0.048089634627103806
+      ],
+      "observed_gain": [
+        0.01961667835712433,
+        0.03327595815062523,
+        0.03115195222198963,
+        0.04208553209900856,
+        0.04128125682473183
+      ]
+    }
+  },
+  "disagreements": {
+    "direct_stops": {
+      "n": 902,
+      "net_gain": 0.01824835129082203
+    },
+    "gather_stops": {
+      "n": 1090,
+      "net_gain": -0.0076972367241978645
+    }
+  },
+  "policies": {
+    "D": {
+      "utility": 0.695964515209198,
+      "accuracy": 0.7096999883651733,
+      "cost": 0.013735499233007431,
+      "depth": [
+        0.2452,
+        0.303,
+        0.4518
+      ],
+      "sequence_counts": [
+        2452,
+        0,
+        0,
+        0,
+        0,
+        0,
+        274,
+        0,
+        144,
+        26,
+        209,
+        205,
+        965,
+        816,
+        0,
+        84,
+        86,
+        195,
+        682,
+        659,
+        189,
+        0,
+        106,
+        85,
+        605,
+        620,
+        204,
+        59,
+        0,
+        173,
+        504,
+        386,
+        83,
+        23,
+        166,
+        0
+      ],
+      "frequency_wait": 0.3339,
+      "frequency_reveal": 0.7274,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 858,
+          "corrected": 123,
+          "spoiled": 54
+        },
+        {
+          "action": 2,
+          "n": 2146,
+          "corrected": 112,
+          "spoiled": 57
+        },
+        {
+          "action": 3,
+          "n": 1721,
+          "corrected": 114,
+          "spoiled": 66
+        },
+        {
+          "action": 4,
+          "n": 1661,
+          "corrected": 135,
+          "spoiled": 74
+        },
+        {
+          "action": 5,
+          "n": 1162,
+          "corrected": 95,
+          "spoiled": 51
+        },
+        {
+          "action": 1,
+          "n": 2481,
+          "corrected": 433,
+          "spoiled": 248
+        },
+        {
+          "action": 2,
+          "n": 620,
+          "corrected": 42,
+          "spoiled": 23
+        },
+        {
+          "action": 3,
+          "n": 192,
+          "corrected": 20,
+          "spoiled": 12
+        },
+        {
+          "action": 4,
+          "n": 567,
+          "corrected": 43,
+          "spoiled": 34
+        },
+        {
+          "action": 5,
+          "n": 658,
+          "corrected": 60,
+          "spoiled": 24
+        }
+      ]
+    },
+    "G": {
+      "utility": 0.6977840065956116,
+      "accuracy": 0.7075999975204468,
+      "cost": 0.009815999306738377,
+      "depth": [
+        0.404,
+        0.3118,
+        0.2842
+      ],
+      "sequence_counts": [
+        4040,
+        0,
+        0,
+        0,
+        0,
+        0,
+        511,
+        0,
+        130,
+        306,
+        66,
+        175,
+        587,
+        151,
+        0,
+        154,
+        94,
+        93,
+        1225,
+        387,
+        248,
+        0,
+        187,
+        205,
+        484,
+        196,
+        72,
+        99,
+        0,
+        47,
+        311,
+        106,
+        44,
+        55,
+        27,
+        0
+      ],
+      "frequency_wait": 0.2028,
+      "frequency_reveal": 0.5449,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 1188,
+          "corrected": 213,
+          "spoiled": 132
+        },
+        {
+          "action": 2,
+          "n": 1079,
+          "corrected": 69,
+          "spoiled": 37
+        },
+        {
+          "action": 3,
+          "n": 2252,
+          "corrected": 179,
+          "spoiled": 107
+        },
+        {
+          "action": 4,
+          "n": 898,
+          "corrected": 77,
+          "spoiled": 39
+        },
+        {
+          "action": 5,
+          "n": 543,
+          "corrected": 43,
+          "spoiled": 20
+        },
+        {
+          "action": 1,
+          "n": 840,
+          "corrected": 186,
+          "spoiled": 83
+        },
+        {
+          "action": 2,
+          "n": 494,
+          "corrected": 58,
+          "spoiled": 25
+        },
+        {
+          "action": 3,
+          "n": 614,
+          "corrected": 72,
+          "spoiled": 36
+        },
+        {
+          "action": 4,
+          "n": 374,
+          "corrected": 54,
+          "spoiled": 14
+        },
+        {
+          "action": 5,
+          "n": 520,
+          "corrected": 75,
+          "spoiled": 20
+        }
+      ]
+    },
+    "F": {
+      "utility": 0.6908594965934753,
+      "accuracy": 0.7056000232696533,
+      "cost": 0.014740499667823315,
+      "depth": [
+        0.1519,
+        0.327,
+        0.5211
+      ],
+      "sequence_counts": [
+        1519,
+        0,
+        0,
+        0,
+        0,
+        0,
+        304,
+        0,
+        75,
+        324,
+        432,
+        119,
+        1107,
+        177,
+        0,
+        412,
+        639,
+        113,
+        217,
+        170,
+        39,
+        0,
+        244,
+        122,
+        535,
+        255,
+        72,
+        355,
+        0,
+        128,
+        1107,
+        241,
+        44,
+        318,
+        932,
+        0
+      ],
+      "frequency_wait": 0.2097,
+      "frequency_reveal": 0.8177,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 1254,
+          "corrected": 153,
+          "spoiled": 118
+        },
+        {
+          "action": 2,
+          "n": 2448,
+          "corrected": 134,
+          "spoiled": 72
+        },
+        {
+          "action": 3,
+          "n": 792,
+          "corrected": 58,
+          "spoiled": 40
+        },
+        {
+          "action": 4,
+          "n": 1345,
+          "corrected": 76,
+          "spoiled": 44
+        },
+        {
+          "action": 5,
+          "n": 2642,
+          "corrected": 161,
+          "spoiled": 66
+        },
+        {
+          "action": 1,
+          "n": 843,
+          "corrected": 174,
+          "spoiled": 80
+        },
+        {
+          "action": 2,
+          "n": 230,
+          "corrected": 23,
+          "spoiled": 6
+        },
+        {
+          "action": 3,
+          "n": 1409,
+          "corrected": 103,
+          "spoiled": 59
+        },
+        {
+          "action": 4,
+          "n": 2247,
+          "corrected": 177,
+          "spoiled": 93
+        },
+        {
+          "action": 5,
+          "n": 482,
+          "corrected": 42,
+          "spoiled": 30
+        }
+      ]
+    },
+    "V": {
+      "utility": 0.6929654479026794,
+      "accuracy": 0.7046999931335449,
+      "cost": 0.011734500527381897,
+      "depth": [
+        0.3028,
+        0.3009,
+        0.3963
+      ],
+      "sequence_counts": [
+        3028,
+        0,
+        0,
+        0,
+        0,
+        0,
+        239,
+        0,
+        8,
+        26,
+        53,
+        293,
+        743,
+        181,
+        0,
+        81,
+        174,
+        342,
+        553,
+        164,
+        45,
+        0,
+        135,
+        657,
+        915,
+        462,
+        79,
+        90,
+        0,
+        626,
+        559,
+        173,
+        18,
+        135,
+        221,
+        0
+      ],
+      "frequency_wait": 0.1599,
+      "frequency_reveal": 0.6733,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 619,
+          "corrected": 82,
+          "spoiled": 64
+        },
+        {
+          "action": 2,
+          "n": 1521,
+          "corrected": 78,
+          "spoiled": 39
+        },
+        {
+          "action": 3,
+          "n": 1554,
+          "corrected": 121,
+          "spoiled": 86
+        },
+        {
+          "action": 4,
+          "n": 2172,
+          "corrected": 161,
+          "spoiled": 91
+        },
+        {
+          "action": 5,
+          "n": 1106,
+          "corrected": 90,
+          "spoiled": 36
+        },
+        {
+          "action": 1,
+          "n": 980,
+          "corrected": 207,
+          "spoiled": 98
+        },
+        {
+          "action": 2,
+          "n": 150,
+          "corrected": 10,
+          "spoiled": 8
+        },
+        {
+          "action": 3,
+          "n": 332,
+          "corrected": 47,
+          "spoiled": 22
+        },
+        {
+          "action": 4,
+          "n": 583,
+          "corrected": 49,
+          "spoiled": 17
+        },
+        {
+          "action": 5,
+          "n": 1918,
+          "corrected": 193,
+          "spoiled": 93
+        }
+      ]
+    },
+    "J-direct": {
+      "utility": 0.6918999552726746,
+      "accuracy": 0.7049000263214111,
+      "cost": 0.013000000268220901,
+      "depth": [
+        0.2905,
+        0.2558,
+        0.4537
+      ],
+      "sequence_counts": [
+        2905,
+        0,
+        0,
+        0,
+        0,
+        0,
+        220,
+        0,
+        65,
+        228,
+        90,
+        369,
+        747,
+        380,
+        0,
+        259,
+        88,
+        292,
+        725,
+        544,
+        176,
+        0,
+        118,
+        311,
+        518,
+        399,
+        58,
+        78,
+        0,
+        210,
+        348,
+        441,
+        122,
+        119,
+        190,
+        0
+      ],
+      "frequency_wait": 0.2736,
+      "frequency_reveal": 0.6875,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 972,
+          "corrected": 101,
+          "spoiled": 76
+        },
+        {
+          "action": 2,
+          "n": 1766,
+          "corrected": 97,
+          "spoiled": 39
+        },
+        {
+          "action": 3,
+          "n": 1874,
+          "corrected": 113,
+          "spoiled": 69
+        },
+        {
+          "action": 4,
+          "n": 1263,
+          "corrected": 77,
+          "spoiled": 47
+        },
+        {
+          "action": 5,
+          "n": 1220,
+          "corrected": 118,
+          "spoiled": 35
+        },
+        {
+          "action": 1,
+          "n": 1764,
+          "corrected": 328,
+          "spoiled": 185
+        },
+        {
+          "action": 2,
+          "n": 421,
+          "corrected": 17,
+          "spoiled": 11
+        },
+        {
+          "action": 3,
+          "n": 684,
+          "corrected": 65,
+          "spoiled": 30
+        },
+        {
+          "action": 4,
+          "n": 486,
+          "corrected": 47,
+          "spoiled": 26
+        },
+        {
+          "action": 5,
+          "n": 1182,
+          "corrected": 83,
+          "spoiled": 42
+        }
+      ]
+    },
+    "J-gather": {
+      "utility": 0.6946929693222046,
+      "accuracy": 0.7067999839782715,
+      "cost": 0.0121069997549057,
+      "depth": [
+        0.2798,
+        0.3459,
+        0.3743
+      ],
+      "sequence_counts": [
+        2798,
+        0,
+        0,
+        0,
+        0,
+        0,
+        432,
+        0,
+        53,
+        110,
+        51,
+        167,
+        503,
+        285,
+        0,
+        153,
+        101,
+        190,
+        970,
+        514,
+        161,
+        0,
+        202,
+        274,
+        715,
+        232,
+        77,
+        125,
+        0,
+        158,
+        839,
+        480,
+        95,
+        87,
+        228,
+        0
+      ],
+      "frequency_wait": 0.2324,
+      "frequency_reveal": 0.677,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 813,
+          "corrected": 99,
+          "spoiled": 66
+        },
+        {
+          "action": 2,
+          "n": 1232,
+          "corrected": 94,
+          "spoiled": 45
+        },
+        {
+          "action": 3,
+          "n": 2121,
+          "corrected": 160,
+          "spoiled": 97
+        },
+        {
+          "action": 4,
+          "n": 1307,
+          "corrected": 84,
+          "spoiled": 50
+        },
+        {
+          "action": 5,
+          "n": 1729,
+          "corrected": 153,
+          "spoiled": 56
+        },
+        {
+          "action": 1,
+          "n": 1511,
+          "corrected": 325,
+          "spoiled": 181
+        },
+        {
+          "action": 2,
+          "n": 386,
+          "corrected": 21,
+          "spoiled": 16
+        },
+        {
+          "action": 3,
+          "n": 475,
+          "corrected": 40,
+          "spoiled": 20
+        },
+        {
+          "action": 4,
+          "n": 582,
+          "corrected": 48,
+          "spoiled": 35
+        },
+        {
+          "action": 5,
+          "n": 789,
+          "corrected": 81,
+          "spoiled": 34
+        }
+      ]
+    },
+    "J-direct/J-gather": {
+      "utility": 0.692207932472229,
+      "accuracy": 0.7041000127792358,
+      "cost": 0.011892000213265419,
+      "depth": [
+        0.261,
+        0.4019,
+        0.3371
+      ],
+      "sequence_counts": [
+        2610,
+        0,
+        0,
+        0,
+        0,
+        0,
+        506,
+        0,
+        45,
+        105,
+        36,
+        160,
+        607,
+        273,
+        0,
+        137,
+        75,
+        164,
+        1187,
+        483,
+        141,
+        0,
+        172,
+        266,
+        804,
+        213,
+        59,
+        113,
+        0,
+        140,
+        915,
+        441,
+        78,
+        79,
+        191,
+        0
+      ],
+      "frequency_wait": 0.2262,
+      "frequency_reveal": 0.6884,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 852,
+          "corrected": 87,
+          "spoiled": 60
+        },
+        {
+          "action": 2,
+          "n": 1256,
+          "corrected": 89,
+          "spoiled": 35
+        },
+        {
+          "action": 3,
+          "n": 2249,
+          "corrected": 150,
+          "spoiled": 90
+        },
+        {
+          "action": 4,
+          "n": 1329,
+          "corrected": 72,
+          "spoiled": 48
+        },
+        {
+          "action": 5,
+          "n": 1704,
+          "corrected": 142,
+          "spoiled": 54
+        },
+        {
+          "action": 1,
+          "n": 1410,
+          "corrected": 303,
+          "spoiled": 168
+        },
+        {
+          "action": 2,
+          "n": 323,
+          "corrected": 23,
+          "spoiled": 10
+        },
+        {
+          "action": 3,
+          "n": 434,
+          "corrected": 38,
+          "spoiled": 14
+        },
+        {
+          "action": 4,
+          "n": 474,
+          "corrected": 36,
+          "spoiled": 26
+        },
+        {
+          "action": 5,
+          "n": 730,
+          "corrected": 74,
+          "spoiled": 31
+        }
+      ]
+    },
+    "J-gather/J-direct": {
+      "utility": 0.6970199942588806,
+      "accuracy": 0.7098000049591064,
+      "cost": 0.01278000045567751,
+      "depth": [
+        0.3057,
+        0.2453,
+        0.449
+      ],
+      "sequence_counts": [
+        3057,
+        0,
+        0,
+        0,
+        0,
+        0,
+        207,
+        0,
+        57,
+        207,
+        103,
+        339,
+        729,
+        384,
+        0,
+        264,
+        83,
+        274,
+        698,
+        536,
+        172,
+        0,
+        131,
+        288,
+        500,
+        418,
+        56,
+        100,
+        0,
+        210,
+        319,
+        443,
+        111,
+        109,
+        205,
+        0
+      ],
+      "frequency_wait": 0.2694,
+      "frequency_reveal": 0.6736,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 913,
+          "corrected": 107,
+          "spoiled": 76
+        },
+        {
+          "action": 2,
+          "n": 1734,
+          "corrected": 114,
+          "spoiled": 45
+        },
+        {
+          "action": 3,
+          "n": 1825,
+          "corrected": 121,
+          "spoiled": 76
+        },
+        {
+          "action": 4,
+          "n": 1284,
+          "corrected": 96,
+          "spoiled": 52
+        },
+        {
+          "action": 5,
+          "n": 1187,
+          "corrected": 131,
+          "spoiled": 43
+        },
+        {
+          "action": 1,
+          "n": 1781,
+          "corrected": 341,
+          "spoiled": 192
+        },
+        {
+          "action": 2,
+          "n": 396,
+          "corrected": 19,
+          "spoiled": 14
+        },
+        {
+          "action": 3,
+          "n": 680,
+          "corrected": 65,
+          "spoiled": 36
+        },
+        {
+          "action": 4,
+          "n": 522,
+          "corrected": 56,
+          "spoiled": 26
+        },
+        {
+          "action": 5,
+          "n": 1111,
+          "corrected": 85,
+          "spoiled": 40
+        }
+      ]
+    },
+    "no_wait": {
+      "utility": 0.6932129859924316,
+      "accuracy": 0.7024000287055969,
+      "cost": 0.009186999872326851,
+      "depth": [
+        0.3905,
+        0.3003,
+        0.3092
+      ],
+      "sequence_counts": [
+        3905,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        234,
+        0,
+        0,
+        102,
+        83,
+        120,
+        1080,
+        0,
+        252,
+        0,
+        303,
+        581,
+        933,
+        0,
+        147,
+        426,
+        0,
+        374,
+        756,
+        0,
+        147,
+        259,
+        298,
+        0
+      ],
+      "frequency_wait": 0.0,
+      "frequency_reveal": 0.6095,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 2,
+          "n": 539,
+          "corrected": 57,
+          "spoiled": 23
+        },
+        {
+          "action": 3,
+          "n": 2216,
+          "corrected": 166,
+          "spoiled": 84
+        },
+        {
+          "action": 4,
+          "n": 1880,
+          "corrected": 141,
+          "spoiled": 80
+        },
+        {
+          "action": 5,
+          "n": 1460,
+          "corrected": 133,
+          "spoiled": 55
+        },
+        {
+          "action": 1,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 2,
+          "n": 546,
+          "corrected": 50,
+          "spoiled": 34
+        },
+        {
+          "action": 3,
+          "n": 787,
+          "corrected": 77,
+          "spoiled": 30
+        },
+        {
+          "action": 4,
+          "n": 684,
+          "corrected": 95,
+          "spoiled": 35
+        },
+        {
+          "action": 5,
+          "n": 1075,
+          "corrected": 118,
+          "spoiled": 35
+        }
+      ]
+    },
+    "no_reveal": {
+      "utility": 0.6832039952278137,
+      "accuracy": 0.689300000667572,
+      "cost": 0.006095999851822853,
+      "depth": [
+        0.5936,
+        0.4064,
+        0.0
+      ],
+      "sequence_counts": [
+        5936,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4064,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "frequency_wait": 0.4064,
+      "frequency_reveal": 0.0,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 4064,
+          "corrected": 701,
+          "spoiled": 371
+        },
+        {
+          "action": 2,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 3,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 4,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 5,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 1,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 2,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 3,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 4,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 5,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        }
+      ]
+    },
+    "myopic": {
+      "utility": 0.6970364451408386,
+      "accuracy": 0.7073000073432922,
+      "cost": 0.010263499803841114,
+      "depth": [
+        0.3975,
+        0.2936,
+        0.3089
+      ],
+      "sequence_counts": [
+        3975,
+        0,
+        0,
+        0,
+        0,
+        0,
+        697,
+        0,
+        65,
+        164,
+        86,
+        253,
+        307,
+        133,
+        0,
+        62,
+        52,
+        110,
+        872,
+        281,
+        93,
+        0,
+        146,
+        270,
+        351,
+        229,
+        47,
+        149,
+        0,
+        109,
+        709,
+        391,
+        115,
+        194,
+        140,
+        0
+      ],
+      "frequency_wait": 0.2299,
+      "frequency_reveal": 0.5328,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 1265,
+          "corrected": 187,
+          "spoiled": 97
+        },
+        {
+          "action": 2,
+          "n": 664,
+          "corrected": 53,
+          "spoiled": 24
+        },
+        {
+          "action": 3,
+          "n": 1662,
+          "corrected": 111,
+          "spoiled": 53
+        },
+        {
+          "action": 4,
+          "n": 885,
+          "corrected": 85,
+          "spoiled": 41
+        },
+        {
+          "action": 5,
+          "n": 1549,
+          "corrected": 134,
+          "spoiled": 61
+        },
+        {
+          "action": 1,
+          "n": 1034,
+          "corrected": 238,
+          "spoiled": 119
+        },
+        {
+          "action": 2,
+          "n": 320,
+          "corrected": 22,
+          "spoiled": 19
+        },
+        {
+          "action": 3,
+          "n": 569,
+          "corrected": 62,
+          "spoiled": 27
+        },
+        {
+          "action": 4,
+          "n": 424,
+          "corrected": 37,
+          "spoiled": 25
+        },
+        {
+          "action": 5,
+          "n": 742,
+          "corrected": 73,
+          "spoiled": 26
+        }
+      ]
+    },
+    "open_loop": {
+      "utility": 0.6919410228729248,
+      "accuracy": 0.7073000073432922,
+      "cost": 0.015358999371528625,
+      "depth": [
+        0.2766,
+        0.0605,
+        0.6629
+      ],
+      "sequence_counts": [
+        2766,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        140,
+        204,
+        0,
+        0,
+        0,
+        0,
+        196,
+        255,
+        214,
+        0,
+        0,
+        0,
+        39,
+        776,
+        410,
+        1316,
+        0,
+        0,
+        229,
+        1756,
+        155,
+        621,
+        922,
+        0
+      ],
+      "frequency_wait": 0.2992,
+      "frequency_reveal": 0.7233,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 1,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 2,
+          "n": 344,
+          "corrected": 16,
+          "spoiled": 7
+        },
+        {
+          "action": 3,
+          "n": 665,
+          "corrected": 41,
+          "spoiled": 20
+        },
+        {
+          "action": 4,
+          "n": 2541,
+          "corrected": 180,
+          "spoiled": 129
+        },
+        {
+          "action": 5,
+          "n": 3683,
+          "corrected": 358,
+          "spoiled": 151
+        },
+        {
+          "action": 1,
+          "n": 2991,
+          "corrected": 429,
+          "spoiled": 297
+        },
+        {
+          "action": 2,
+          "n": 779,
+          "corrected": 50,
+          "spoiled": 31
+        },
+        {
+          "action": 3,
+          "n": 1937,
+          "corrected": 129,
+          "spoiled": 80
+        },
+        {
+          "action": 4,
+          "n": 922,
+          "corrected": 62,
+          "spoiled": 40
+        },
+        {
+          "action": 5,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        }
+      ]
+    },
+    "matched_open": {
+      "utility": 0.6915770173072815,
+      "accuracy": 0.7053999900817871,
+      "cost": 0.013822999782860279,
+      "depth": [
+        0.2798,
+        0.1797,
+        0.5405
+      ],
+      "sequence_counts": [
+        2798,
+        0,
+        0,
+        0,
+        0,
+        0,
+        120,
+        0,
+        42,
+        76,
+        156,
+        419,
+        338,
+        323,
+        0,
+        183,
+        210,
+        178,
+        473,
+        407,
+        125,
+        0,
+        703,
+        413,
+        352,
+        310,
+        180,
+        244,
+        0,
+        221,
+        514,
+        579,
+        169,
+        200,
+        267,
+        0
+      ],
+      "frequency_wait": 0.2432,
+      "frequency_reveal": 0.7082,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 813,
+          "corrected": 99,
+          "spoiled": 66
+        },
+        {
+          "action": 2,
+          "n": 1232,
+          "corrected": 94,
+          "spoiled": 45
+        },
+        {
+          "action": 3,
+          "n": 2121,
+          "corrected": 160,
+          "spoiled": 97
+        },
+        {
+          "action": 4,
+          "n": 1307,
+          "corrected": 84,
+          "spoiled": 50
+        },
+        {
+          "action": 5,
+          "n": 1729,
+          "corrected": 153,
+          "spoiled": 56
+        },
+        {
+          "action": 1,
+          "n": 1619,
+          "corrected": 277,
+          "spoiled": 183
+        },
+        {
+          "action": 2,
+          "n": 516,
+          "corrected": 35,
+          "spoiled": 21
+        },
+        {
+          "action": 3,
+          "n": 703,
+          "corrected": 53,
+          "spoiled": 34
+        },
+        {
+          "action": 4,
+          "n": 1336,
+          "corrected": 104,
+          "spoiled": 65
+        },
+        {
+          "action": 5,
+          "n": 1231,
+          "corrected": 98,
+          "spoiled": 49
+        }
+      ]
+    },
+    "stop": {
+      "utility": 0.6563,
+      "accuracy": 0.6563,
+      "cost": 0.0
+    },
+    "wait": {
+      "utility": 0.6527000003352761,
+      "accuracy": 0.6677,
+      "cost": 0.014999999664723873
+    },
+    "random_one": {
+      "utility": 0.6686750002235174,
+      "accuracy": 0.678675,
+      "cost": 0.009999999776482582
+    },
+    "random_two": {
+      "utility": 0.6771000004470349,
+      "accuracy": 0.6971,
+      "cost": 0.019999999552965164
+    },
+    "wait_random": {
+      "utility": 0.6701750005587935,
+      "accuracy": 0.695175,
+      "cost": 0.024999999441206455
+    },
+    "best_fixed": {
+      "utility": 0.6775999069213867,
+      "accuracy": 0.6976000070571899,
+      "cost": 0.019999999552965164,
+      "depth": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sequence_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0
+      ],
+      "frequency_wait": 0.0,
+      "frequency_reveal": 1.0,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 2,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 3,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 4,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 5,
+          "n": 10000,
+          "corrected": 604,
+          "spoiled": 311
+        },
+        {
+          "action": 1,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 2,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 3,
+          "n": 10000,
+          "corrected": 469,
+          "spoiled": 349
+        },
+        {
+          "action": 4,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 5,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        }
+      ]
+    },
+    "hindsight": {
+      "utility": 0.8779304623603821,
+      "accuracy": 0.8810999989509583,
+      "cost": 0.0031695000361651182,
+      "depth": [
+        0.7752,
+        0.1666,
+        0.0582
+      ],
+      "sequence_counts": [
+        7752,
+        0,
+        0,
+        0,
+        0,
+        0,
+        419,
+        0,
+        0,
+        0,
+        0,
+        0,
+        503,
+        89,
+        0,
+        0,
+        0,
+        0,
+        301,
+        59,
+        88,
+        0,
+        0,
+        0,
+        266,
+        66,
+        57,
+        47,
+        0,
+        0,
+        177,
+        46,
+        48,
+        42,
+        40,
+        0
+      ],
+      "frequency_wait": 0.0679,
+      "frequency_reveal": 0.1829,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 419,
+          "corrected": 419,
+          "spoiled": 0
+        },
+        {
+          "action": 2,
+          "n": 592,
+          "corrected": 503,
+          "spoiled": 0
+        },
+        {
+          "action": 3,
+          "n": 448,
+          "corrected": 301,
+          "spoiled": 0
+        },
+        {
+          "action": 4,
+          "n": 436,
+          "corrected": 266,
+          "spoiled": 0
+        },
+        {
+          "action": 5,
+          "n": 353,
+          "corrected": 177,
+          "spoiled": 0
+        },
+        {
+          "action": 1,
+          "n": 260,
+          "corrected": 260,
+          "spoiled": 0
+        },
+        {
+          "action": 2,
+          "n": 193,
+          "corrected": 193,
+          "spoiled": 0
+        },
+        {
+          "action": 3,
+          "n": 89,
+          "corrected": 89,
+          "spoiled": 0
+        },
+        {
+          "action": 4,
+          "n": 40,
+          "corrected": 40,
+          "spoiled": 0
+        },
+        {
+          "action": 5,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        }
+      ]
+    },
+    "max_softmax": {
+      "utility": 0.6902654767036438,
+      "accuracy": 0.7014999985694885,
+      "cost": 0.01123450044542551,
+      "depth": [
+        0.3792,
+        0.2857,
+        0.3351
+      ],
+      "sequence_counts": [
+        3792,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2857,
+        3351,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "frequency_wait": 0.3351,
+      "frequency_reveal": 0.6208,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 2,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 3,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 4,
+          "n": 6208,
+          "corrected": 564,
+          "spoiled": 326
+        },
+        {
+          "action": 5,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 1,
+          "n": 3351,
+          "corrected": 651,
+          "spoiled": 437
+        },
+        {
+          "action": 2,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 3,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 4,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 5,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        }
+      ]
+    },
+    "D_price_refit_0.5": {
+      "utility": 0.7043874859809875,
+      "accuracy": 0.7117000222206116,
+      "cost": 0.0073124999180436134,
+      "depth": [
+        0.2184,
+        0.2958,
+        0.4858
+      ],
+      "sequence_counts": [
+        2184,
+        0,
+        0,
+        0,
+        0,
+        0,
+        457,
+        0,
+        250,
+        41,
+        287,
+        282,
+        621,
+        471,
+        0,
+        51,
+        57,
+        107,
+        448,
+        762,
+        151,
+        0,
+        57,
+        75,
+        819,
+        666,
+        226,
+        61,
+        0,
+        179,
+        613,
+        686,
+        172,
+        43,
+        234,
+        0
+      ],
+      "frequency_wait": 0.3902,
+      "frequency_reveal": 0.7359,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 1317,
+          "corrected": 168,
+          "spoiled": 62
+        },
+        {
+          "action": 2,
+          "n": 1307,
+          "corrected": 60,
+          "spoiled": 35
+        },
+        {
+          "action": 3,
+          "n": 1493,
+          "corrected": 93,
+          "spoiled": 53
+        },
+        {
+          "action": 4,
+          "n": 1951,
+          "corrected": 127,
+          "spoiled": 88
+        },
+        {
+          "action": 5,
+          "n": 1748,
+          "corrected": 148,
+          "spoiled": 71
+        },
+        {
+          "action": 1,
+          "n": 2585,
+          "corrected": 434,
+          "spoiled": 263
+        },
+        {
+          "action": 2,
+          "n": 799,
+          "corrected": 49,
+          "spoiled": 32
+        },
+        {
+          "action": 3,
+          "n": 196,
+          "corrected": 20,
+          "spoiled": 7
+        },
+        {
+          "action": 4,
+          "n": 635,
+          "corrected": 55,
+          "spoiled": 31
+        },
+        {
+          "action": 5,
+          "n": 643,
+          "corrected": 64,
+          "spoiled": 22
+        }
+      ]
+    },
+    "D_price_frozen_0.5": {
+      "utility": 0.7018965482711792,
+      "accuracy": 0.7091000080108643,
+      "cost": 0.007203499786555767,
+      "depth": [
+        0.2245,
+        0.2906,
+        0.4849
+      ],
+      "sequence_counts": [
+        2245,
+        0,
+        0,
+        0,
+        0,
+        0,
+        299,
+        0,
+        180,
+        30,
+        253,
+        250,
+        932,
+        854,
+        0,
+        87,
+        99,
+        193,
+        664,
+        686,
+        197,
+        0,
+        113,
+        84,
+        556,
+        644,
+        224,
+        63,
+        0,
+        171,
+        455,
+        410,
+        97,
+        28,
+        186,
+        0
+      ],
+      "frequency_wait": 0.3606,
+      "frequency_reveal": 0.7456,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 1012,
+          "corrected": 143,
+          "spoiled": 65
+        },
+        {
+          "action": 2,
+          "n": 2165,
+          "corrected": 110,
+          "spoiled": 60
+        },
+        {
+          "action": 3,
+          "n": 1744,
+          "corrected": 113,
+          "spoiled": 66
+        },
+        {
+          "action": 4,
+          "n": 1658,
+          "corrected": 130,
+          "spoiled": 72
+        },
+        {
+          "action": 5,
+          "n": 1176,
+          "corrected": 94,
+          "spoiled": 52
+        },
+        {
+          "action": 1,
+          "n": 2594,
+          "corrected": 440,
+          "spoiled": 264
+        },
+        {
+          "action": 2,
+          "n": 698,
+          "corrected": 45,
+          "spoiled": 26
+        },
+        {
+          "action": 3,
+          "n": 208,
+          "corrected": 19,
+          "spoiled": 13
+        },
+        {
+          "action": 4,
+          "n": 651,
+          "corrected": 45,
+          "spoiled": 34
+        },
+        {
+          "action": 5,
+          "n": 698,
+          "corrected": 64,
+          "spoiled": 23
+        }
+      ]
+    },
+    "G_price_refit_0.5": {
+      "utility": 0.7019632458686829,
+      "accuracy": 0.7070000171661377,
+      "cost": 0.005036749877035618,
+      "depth": [
+        0.3996,
+        0.3004,
+        0.3
+      ],
+      "sequence_counts": [
+        3996,
+        0,
+        0,
+        0,
+        0,
+        0,
+        577,
+        0,
+        135,
+        263,
+        85,
+        175,
+        496,
+        106,
+        0,
+        174,
+        87,
+        96,
+        647,
+        188,
+        145,
+        0,
+        89,
+        83,
+        626,
+        321,
+        116,
+        181,
+        0,
+        47,
+        658,
+        289,
+        140,
+        182,
+        98,
+        0
+      ],
+      "frequency_wait": 0.2139,
+      "frequency_reveal": 0.5427,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 1235,
+          "corrected": 191,
+          "spoiled": 121
+        },
+        {
+          "action": 2,
+          "n": 959,
+          "corrected": 66,
+          "spoiled": 40
+        },
+        {
+          "action": 3,
+          "n": 1152,
+          "corrected": 80,
+          "spoiled": 54
+        },
+        {
+          "action": 4,
+          "n": 1291,
+          "corrected": 133,
+          "spoiled": 67
+        },
+        {
+          "action": 5,
+          "n": 1367,
+          "corrected": 151,
+          "spoiled": 58
+        },
+        {
+          "action": 1,
+          "n": 904,
+          "corrected": 217,
+          "spoiled": 106
+        },
+        {
+          "action": 2,
+          "n": 536,
+          "corrected": 60,
+          "spoiled": 30
+        },
+        {
+          "action": 3,
+          "n": 800,
+          "corrected": 82,
+          "spoiled": 45
+        },
+        {
+          "action": 4,
+          "n": 359,
+          "corrected": 41,
+          "spoiled": 25
+        },
+        {
+          "action": 5,
+          "n": 401,
+          "corrected": 52,
+          "spoiled": 20
+        }
+      ]
+    },
+    "G_price_frozen_0.5": {
+      "utility": 0.7019749879837036,
+      "accuracy": 0.707099974155426,
+      "cost": 0.005124999675899744,
+      "depth": [
+        0.3876,
+        0.3101,
+        0.3023
+      ],
+      "sequence_counts": [
+        3876,
+        0,
+        0,
+        0,
+        0,
+        0,
+        546,
+        0,
+        142,
+        335,
+        71,
+        205,
+        578,
+        173,
+        0,
+        159,
+        94,
+        97,
+        1195,
+        410,
+        261,
+        0,
+        189,
+        224,
+        482,
+        210,
+        72,
+        96,
+        0,
+        45,
+        300,
+        114,
+        42,
+        55,
+        29,
+        0
+      ],
+      "frequency_wait": 0.2206,
+      "frequency_reveal": 0.5578,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 1299,
+          "corrected": 230,
+          "spoiled": 144
+        },
+        {
+          "action": 2,
+          "n": 1101,
+          "corrected": 69,
+          "spoiled": 39
+        },
+        {
+          "action": 3,
+          "n": 2279,
+          "corrected": 180,
+          "spoiled": 107
+        },
+        {
+          "action": 4,
+          "n": 905,
+          "corrected": 76,
+          "spoiled": 40
+        },
+        {
+          "action": 5,
+          "n": 540,
+          "corrected": 41,
+          "spoiled": 19
+        },
+        {
+          "action": 1,
+          "n": 907,
+          "corrected": 192,
+          "spoiled": 96
+        },
+        {
+          "action": 2,
+          "n": 517,
+          "corrected": 58,
+          "spoiled": 24
+        },
+        {
+          "action": 3,
+          "n": 645,
+          "corrected": 69,
+          "spoiled": 35
+        },
+        {
+          "action": 4,
+          "n": 383,
+          "corrected": 54,
+          "spoiled": 14
+        },
+        {
+          "action": 5,
+          "n": 571,
+          "corrected": 79,
+          "spoiled": 22
+        }
+      ]
+    },
+    "F_price_refit_0.5": {
+      "utility": 0.6997862458229065,
+      "accuracy": 0.70660001039505,
+      "cost": 0.006813749670982361,
+      "depth": [
+        0.2379,
+        0.269,
+        0.4931
+      ],
+      "sequence_counts": [
+        2379,
+        0,
+        0,
+        0,
+        0,
+        0,
+        275,
+        0,
+        47,
+        328,
+        392,
+        105,
+        604,
+        176,
+        0,
+        258,
+        522,
+        86,
+        501,
+        269,
+        97,
+        0,
+        533,
+        186,
+        860,
+        351,
+        126,
+        420,
+        0,
+        149,
+        450,
+        208,
+        21,
+        184,
+        473,
+        0
+      ],
+      "frequency_wait": 0.2151,
+      "frequency_reveal": 0.7346,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 1147,
+          "corrected": 139,
+          "spoiled": 100
+        },
+        {
+          "action": 2,
+          "n": 1646,
+          "corrected": 106,
+          "spoiled": 46
+        },
+        {
+          "action": 3,
+          "n": 1586,
+          "corrected": 114,
+          "spoiled": 75
+        },
+        {
+          "action": 4,
+          "n": 1906,
+          "corrected": 100,
+          "spoiled": 57
+        },
+        {
+          "action": 5,
+          "n": 1336,
+          "corrected": 106,
+          "spoiled": 55
+        },
+        {
+          "action": 1,
+          "n": 1004,
+          "corrected": 200,
+          "spoiled": 83
+        },
+        {
+          "action": 2,
+          "n": 291,
+          "corrected": 22,
+          "spoiled": 8
+        },
+        {
+          "action": 3,
+          "n": 1190,
+          "corrected": 73,
+          "spoiled": 52
+        },
+        {
+          "action": 4,
+          "n": 1920,
+          "corrected": 163,
+          "spoiled": 68
+        },
+        {
+          "action": 5,
+          "n": 526,
+          "corrected": 53,
+          "spoiled": 29
+        }
+      ]
+    },
+    "F_price_frozen_0.5": {
+      "utility": 0.6991844773292542,
+      "accuracy": 0.7069000005722046,
+      "cost": 0.007715499959886074,
+      "depth": [
+        0.1345,
+        0.3023,
+        0.5632
+      ],
+      "sequence_counts": [
+        1345,
+        0,
+        0,
+        0,
+        0,
+        0,
+        299,
+        0,
+        84,
+        388,
+        491,
+        134,
+        1027,
+        188,
+        0,
+        447,
+        699,
+        116,
+        201,
+        175,
+        38,
+        0,
+        248,
+        127,
+        481,
+        268,
+        72,
+        384,
+        0,
+        130,
+        1015,
+        261,
+        46,
+        339,
+        997,
+        0
+      ],
+      "frequency_wait": 0.2288,
+      "frequency_reveal": 0.8356,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 1396,
+          "corrected": 170,
+          "spoiled": 129
+        },
+        {
+          "action": 2,
+          "n": 2477,
+          "corrected": 134,
+          "spoiled": 71
+        },
+        {
+          "action": 3,
+          "n": 789,
+          "corrected": 57,
+          "spoiled": 40
+        },
+        {
+          "action": 4,
+          "n": 1335,
+          "corrected": 74,
+          "spoiled": 44
+        },
+        {
+          "action": 5,
+          "n": 2658,
+          "corrected": 158,
+          "spoiled": 66
+        },
+        {
+          "action": 1,
+          "n": 892,
+          "corrected": 186,
+          "spoiled": 87
+        },
+        {
+          "action": 2,
+          "n": 240,
+          "corrected": 25,
+          "spoiled": 7
+        },
+        {
+          "action": 3,
+          "n": 1558,
+          "corrected": 106,
+          "spoiled": 59
+        },
+        {
+          "action": 4,
+          "n": 2435,
+          "corrected": 180,
+          "spoiled": 94
+        },
+        {
+          "action": 5,
+          "n": 507,
+          "corrected": 44,
+          "spoiled": 31
+        }
+      ]
+    },
+    "V_price_refit_0.5": {
+      "utility": 0.6997039914131165,
+      "accuracy": 0.7055000066757202,
+      "cost": 0.005795999895781279,
+      "depth": [
+        0.3416,
+        0.2706,
+        0.3878
+      ],
+      "sequence_counts": [
+        3416,
+        0,
+        0,
+        0,
+        0,
+        0,
+        536,
+        0,
+        38,
+        42,
+        118,
+        489,
+        545,
+        136,
+        0,
+        94,
+        84,
+        257,
+        537,
+        182,
+        57,
+        0,
+        88,
+        421,
+        494,
+        433,
+        107,
+        114,
+        0,
+        524,
+        594,
+        286,
+        43,
+        148,
+        217,
+        0
+      ],
+      "frequency_wait": 0.226,
+      "frequency_reveal": 0.6048,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 1223,
+          "corrected": 147,
+          "spoiled": 110
+        },
+        {
+          "action": 2,
+          "n": 1116,
+          "corrected": 73,
+          "spoiled": 24
+        },
+        {
+          "action": 3,
+          "n": 1285,
+          "corrected": 90,
+          "spoiled": 63
+        },
+        {
+          "action": 4,
+          "n": 1672,
+          "corrected": 165,
+          "spoiled": 81
+        },
+        {
+          "action": 5,
+          "n": 1288,
+          "corrected": 121,
+          "spoiled": 54
+        },
+        {
+          "action": 1,
+          "n": 1037,
+          "corrected": 206,
+          "spoiled": 108
+        },
+        {
+          "action": 2,
+          "n": 245,
+          "corrected": 12,
+          "spoiled": 9
+        },
+        {
+          "action": 3,
+          "n": 398,
+          "corrected": 51,
+          "spoiled": 20
+        },
+        {
+          "action": 4,
+          "n": 507,
+          "corrected": 37,
+          "spoiled": 21
+        },
+        {
+          "action": 5,
+          "n": 1691,
+          "corrected": 178,
+          "spoiled": 98
+        }
+      ]
+    },
+    "V_price_frozen_0.5": {
+      "utility": 0.6986740231513977,
+      "accuracy": 0.704800009727478,
+      "cost": 0.006125999614596367,
+      "depth": [
+        0.2855,
+        0.2924,
+        0.4221
+      ],
+      "sequence_counts": [
+        2855,
+        0,
+        0,
+        0,
+        0,
+        0,
+        250,
+        0,
+        11,
+        32,
+        61,
+        340,
+        720,
+        209,
+        0,
+        85,
+        186,
+        353,
+        527,
+        185,
+        58,
+        0,
+        146,
+        662,
+        886,
+        502,
+        82,
+        94,
+        0,
+        638,
+        541,
+        182,
+        19,
+        135,
+        241,
+        0
+      ],
+      "frequency_wait": 0.1772,
+      "frequency_reveal": 0.6895,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 694,
+          "corrected": 92,
+          "spoiled": 71
+        },
+        {
+          "action": 2,
+          "n": 1553,
+          "corrected": 79,
+          "spoiled": 40
+        },
+        {
+          "action": 3,
+          "n": 1578,
+          "corrected": 122,
+          "spoiled": 87
+        },
+        {
+          "action": 4,
+          "n": 2202,
+          "corrected": 160,
+          "spoiled": 91
+        },
+        {
+          "action": 5,
+          "n": 1118,
+          "corrected": 89,
+          "spoiled": 36
+        },
+        {
+          "action": 1,
+          "n": 1078,
+          "corrected": 223,
+          "spoiled": 113
+        },
+        {
+          "action": 2,
+          "n": 170,
+          "corrected": 10,
+          "spoiled": 9
+        },
+        {
+          "action": 3,
+          "n": 346,
+          "corrected": 47,
+          "spoiled": 22
+        },
+        {
+          "action": 4,
+          "n": 634,
+          "corrected": 48,
+          "spoiled": 21
+        },
+        {
+          "action": 5,
+          "n": 1993,
+          "corrected": 199,
+          "spoiled": 94
+        }
+      ]
+    },
+    "J-direct_price_refit_0.5": {
+      "utility": 0.6971662044525146,
+      "accuracy": 0.703000009059906,
+      "cost": 0.005833749193698168,
+      "depth": [
+        0.3677,
+        0.2262,
+        0.4061
+      ],
+      "sequence_counts": [
+        3677,
+        0,
+        0,
+        0,
+        0,
+        0,
+        231,
+        0,
+        98,
+        209,
+        106,
+        427,
+        647,
+        273,
+        0,
+        240,
+        77,
+        292,
+        427,
+        282,
+        86,
+        0,
+        61,
+        172,
+        585,
+        433,
+        80,
+        134,
+        0,
+        195,
+        372,
+        508,
+        116,
+        128,
+        144,
+        0
+      ],
+      "frequency_wait": 0.2567,
+      "frequency_reveal": 0.6092,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 1071,
+          "corrected": 141,
+          "spoiled": 68
+        },
+        {
+          "action": 2,
+          "n": 1529,
+          "corrected": 90,
+          "spoiled": 44
+        },
+        {
+          "action": 3,
+          "n": 1028,
+          "corrected": 70,
+          "spoiled": 32
+        },
+        {
+          "action": 4,
+          "n": 1427,
+          "corrected": 93,
+          "spoiled": 51
+        },
+        {
+          "action": 5,
+          "n": 1268,
+          "corrected": 110,
+          "spoiled": 50
+        },
+        {
+          "action": 1,
+          "n": 1496,
+          "corrected": 277,
+          "spoiled": 172
+        },
+        {
+          "action": 2,
+          "n": 380,
+          "corrected": 26,
+          "spoiled": 9
+        },
+        {
+          "action": 3,
+          "n": 711,
+          "corrected": 60,
+          "spoiled": 39
+        },
+        {
+          "action": 4,
+          "n": 388,
+          "corrected": 40,
+          "spoiled": 16
+        },
+        {
+          "action": 5,
+          "n": 1086,
+          "corrected": 82,
+          "spoiled": 41
+        }
+      ]
+    },
+    "J-direct_price_frozen_0.5": {
+      "utility": 0.6991714835166931,
+      "accuracy": 0.7059999704360962,
+      "cost": 0.006828500423580408,
+      "depth": [
+        0.2707,
+        0.2417,
+        0.4876
+      ],
+      "sequence_counts": [
+        2707,
+        0,
+        0,
+        0,
+        0,
+        0,
+        223,
+        0,
+        91,
+        264,
+        100,
+        414,
+        696,
+        424,
+        0,
+        263,
+        90,
+        313,
+        692,
+        579,
+        191,
+        0,
+        118,
+        328,
+        485,
+        428,
+        62,
+        85,
+        0,
+        222,
+        321,
+        453,
+        139,
+        114,
+        198,
+        0
+      ],
+      "frequency_wait": 0.2976,
+      "frequency_reveal": 0.707,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 1092,
+          "corrected": 111,
+          "spoiled": 89
+        },
+        {
+          "action": 2,
+          "n": 1786,
+          "corrected": 98,
+          "spoiled": 39
+        },
+        {
+          "action": 3,
+          "n": 1908,
+          "corrected": 116,
+          "spoiled": 67
+        },
+        {
+          "action": 4,
+          "n": 1282,
+          "corrected": 77,
+          "spoiled": 47
+        },
+        {
+          "action": 5,
+          "n": 1225,
+          "corrected": 118,
+          "spoiled": 35
+        },
+        {
+          "action": 1,
+          "n": 1884,
+          "corrected": 346,
+          "spoiled": 196
+        },
+        {
+          "action": 2,
+          "n": 483,
+          "corrected": 19,
+          "spoiled": 14
+        },
+        {
+          "action": 3,
+          "n": 726,
+          "corrected": 63,
+          "spoiled": 30
+        },
+        {
+          "action": 4,
+          "n": 506,
+          "corrected": 51,
+          "spoiled": 27
+        },
+        {
+          "action": 5,
+          "n": 1277,
+          "corrected": 85,
+          "spoiled": 43
+        }
+      ]
+    },
+    "J-gather_price_refit_0.5": {
+      "utility": 0.7021580338478088,
+      "accuracy": 0.7077000141143799,
+      "cost": 0.005541999824345112,
+      "depth": [
+        0.3627,
+        0.2822,
+        0.3551
+      ],
+      "sequence_counts": [
+        3627,
+        0,
+        0,
+        0,
+        0,
+        0,
+        537,
+        0,
+        48,
+        123,
+        75,
+        208,
+        653,
+        181,
+        0,
+        158,
+        89,
+        245,
+        438,
+        301,
+        110,
+        0,
+        110,
+        159,
+        613,
+        355,
+        128,
+        165,
+        0,
+        160,
+        581,
+        492,
+        94,
+        154,
+        196,
+        0
+      ],
+      "frequency_wait": 0.232,
+      "frequency_reveal": 0.5836,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 991,
+          "corrected": 141,
+          "spoiled": 79
+        },
+        {
+          "action": 2,
+          "n": 1326,
+          "corrected": 90,
+          "spoiled": 49
+        },
+        {
+          "action": 3,
+          "n": 1118,
+          "corrected": 78,
+          "spoiled": 57
+        },
+        {
+          "action": 4,
+          "n": 1421,
+          "corrected": 110,
+          "spoiled": 54
+        },
+        {
+          "action": 5,
+          "n": 1517,
+          "corrected": 158,
+          "spoiled": 55
+        },
+        {
+          "action": 1,
+          "n": 1329,
+          "corrected": 285,
+          "spoiled": 153
+        },
+        {
+          "action": 2,
+          "n": 380,
+          "corrected": 24,
+          "spoiled": 17
+        },
+        {
+          "action": 3,
+          "n": 600,
+          "corrected": 50,
+          "spoiled": 29
+        },
+        {
+          "action": 4,
+          "n": 470,
+          "corrected": 52,
+          "spoiled": 20
+        },
+        {
+          "action": 5,
+          "n": 772,
+          "corrected": 66,
+          "spoiled": 27
+        }
+      ]
+    },
+    "J-gather_price_frozen_0.5": {
+      "utility": 0.7010947465896606,
+      "accuracy": 0.7074000239372253,
+      "cost": 0.006305249873548746,
+      "depth": [
+        0.2633,
+        0.3381,
+        0.3986
+      ],
+      "sequence_counts": [
+        2633,
+        0,
+        0,
+        0,
+        0,
+        0,
+        454,
+        0,
+        64,
+        129,
+        60,
+        188,
+        489,
+        304,
+        0,
+        148,
+        103,
+        196,
+        941,
+        547,
+        173,
+        0,
+        206,
+        283,
+        689,
+        258,
+        85,
+        125,
+        0,
+        169,
+        808,
+        511,
+        102,
+        97,
+        238,
+        0
+      ],
+      "frequency_wait": 0.2515,
+      "frequency_reveal": 0.6913,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 895,
+          "corrected": 107,
+          "spoiled": 70
+        },
+        {
+          "action": 2,
+          "n": 1240,
+          "corrected": 95,
+          "spoiled": 45
+        },
+        {
+          "action": 3,
+          "n": 2150,
+          "corrected": 159,
+          "spoiled": 98
+        },
+        {
+          "action": 4,
+          "n": 1326,
+          "corrected": 82,
+          "spoiled": 51
+        },
+        {
+          "action": 5,
+          "n": 1756,
+          "corrected": 155,
+          "spoiled": 56
+        },
+        {
+          "action": 1,
+          "n": 1620,
+          "corrected": 342,
+          "spoiled": 196
+        },
+        {
+          "action": 2,
+          "n": 424,
+          "corrected": 22,
+          "spoiled": 16
+        },
+        {
+          "action": 3,
+          "n": 499,
+          "corrected": 40,
+          "spoiled": 19
+        },
+        {
+          "action": 4,
+          "n": 607,
+          "corrected": 46,
+          "spoiled": 34
+        },
+        {
+          "action": 5,
+          "n": 836,
+          "corrected": 80,
+          "spoiled": 32
+        }
+      ]
+    },
+    "D_price_refit_1.0": {
+      "utility": 0.6979960203170776,
+      "accuracy": 0.7117999792098999,
+      "cost": 0.013804000802338123,
+      "depth": [
+        0.2457,
+        0.3092,
+        0.4451
+      ],
+      "sequence_counts": [
+        2457,
+        0,
+        0,
+        0,
+        0,
+        0,
+        469,
+        0,
+        197,
+        38,
+        248,
+        239,
+        655,
+        474,
+        0,
+        52,
+        47,
+        110,
+        469,
+        579,
+        120,
+        0,
+        45,
+        71,
+        838,
+        622,
+        207,
+        60,
+        0,
+        179,
+        661,
+        754,
+        168,
+        36,
+        205,
+        0
+      ],
+      "frequency_wait": 0.362,
+      "frequency_reveal": 0.7074,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 1191,
+          "corrected": 163,
+          "spoiled": 58
+        },
+        {
+          "action": 2,
+          "n": 1338,
+          "corrected": 58,
+          "spoiled": 38
+        },
+        {
+          "action": 3,
+          "n": 1284,
+          "corrected": 86,
+          "spoiled": 40
+        },
+        {
+          "action": 4,
+          "n": 1906,
+          "corrected": 130,
+          "spoiled": 84
+        },
+        {
+          "action": 5,
+          "n": 1824,
+          "corrected": 156,
+          "spoiled": 70
+        },
+        {
+          "action": 1,
+          "n": 2429,
+          "corrected": 417,
+          "spoiled": 244
+        },
+        {
+          "action": 2,
+          "n": 692,
+          "corrected": 47,
+          "spoiled": 25
+        },
+        {
+          "action": 3,
+          "n": 186,
+          "corrected": 18,
+          "spoiled": 8
+        },
+        {
+          "action": 4,
+          "n": 545,
+          "corrected": 44,
+          "spoiled": 29
+        },
+        {
+          "action": 5,
+          "n": 599,
+          "corrected": 56,
+          "spoiled": 24
+        }
+      ]
+    },
+    "D_price_frozen_1.0": {
+      "utility": 0.695964515209198,
+      "accuracy": 0.7096999883651733,
+      "cost": 0.013735499233007431,
+      "depth": [
+        0.2452,
+        0.303,
+        0.4518
+      ],
+      "sequence_counts": [
+        2452,
+        0,
+        0,
+        0,
+        0,
+        0,
+        274,
+        0,
+        144,
+        26,
+        209,
+        205,
+        965,
+        816,
+        0,
+        84,
+        86,
+        195,
+        682,
+        659,
+        189,
+        0,
+        106,
+        85,
+        605,
+        620,
+        204,
+        59,
+        0,
+        173,
+        504,
+        386,
+        83,
+        23,
+        166,
+        0
+      ],
+      "frequency_wait": 0.3339,
+      "frequency_reveal": 0.7274,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 858,
+          "corrected": 123,
+          "spoiled": 54
+        },
+        {
+          "action": 2,
+          "n": 2146,
+          "corrected": 112,
+          "spoiled": 57
+        },
+        {
+          "action": 3,
+          "n": 1721,
+          "corrected": 114,
+          "spoiled": 66
+        },
+        {
+          "action": 4,
+          "n": 1661,
+          "corrected": 135,
+          "spoiled": 74
+        },
+        {
+          "action": 5,
+          "n": 1162,
+          "corrected": 95,
+          "spoiled": 51
+        },
+        {
+          "action": 1,
+          "n": 2481,
+          "corrected": 433,
+          "spoiled": 248
+        },
+        {
+          "action": 2,
+          "n": 620,
+          "corrected": 42,
+          "spoiled": 23
+        },
+        {
+          "action": 3,
+          "n": 192,
+          "corrected": 20,
+          "spoiled": 12
+        },
+        {
+          "action": 4,
+          "n": 567,
+          "corrected": 43,
+          "spoiled": 34
+        },
+        {
+          "action": 5,
+          "n": 658,
+          "corrected": 60,
+          "spoiled": 24
+        }
+      ]
+    },
+    "G_price_refit_1.0": {
+      "utility": 0.6972774863243103,
+      "accuracy": 0.7067999839782715,
+      "cost": 0.009522499516606331,
+      "depth": [
+        0.4235,
+        0.2992,
+        0.2773
+      ],
+      "sequence_counts": [
+        4235,
+        0,
+        0,
+        0,
+        0,
+        0,
+        564,
+        0,
+        126,
+        245,
+        79,
+        158,
+        505,
+        81,
+        0,
+        157,
+        82,
+        76,
+        645,
+        168,
+        141,
+        0,
+        81,
+        69,
+        623,
+        296,
+        104,
+        182,
+        0,
+        58,
+        655,
+        252,
+        131,
+        187,
+        100,
+        0
+      ],
+      "frequency_wait": 0.1969,
+      "frequency_reveal": 0.5201,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 1172,
+          "corrected": 188,
+          "spoiled": 116
+        },
+        {
+          "action": 2,
+          "n": 901,
+          "corrected": 65,
+          "spoiled": 36
+        },
+        {
+          "action": 3,
+          "n": 1104,
+          "corrected": 79,
+          "spoiled": 54
+        },
+        {
+          "action": 4,
+          "n": 1263,
+          "corrected": 123,
+          "spoiled": 71
+        },
+        {
+          "action": 5,
+          "n": 1325,
+          "corrected": 156,
+          "spoiled": 55
+        },
+        {
+          "action": 1,
+          "n": 797,
+          "corrected": 193,
+          "spoiled": 88
+        },
+        {
+          "action": 2,
+          "n": 502,
+          "corrected": 56,
+          "spoiled": 29
+        },
+        {
+          "action": 3,
+          "n": 771,
+          "corrected": 85,
+          "spoiled": 44
+        },
+        {
+          "action": 4,
+          "n": 342,
+          "corrected": 44,
+          "spoiled": 22
+        },
+        {
+          "action": 5,
+          "n": 361,
+          "corrected": 51,
+          "spoiled": 20
+        }
+      ]
+    },
+    "G_price_frozen_1.0": {
+      "utility": 0.6977840065956116,
+      "accuracy": 0.7075999975204468,
+      "cost": 0.009815999306738377,
+      "depth": [
+        0.404,
+        0.3118,
+        0.2842
+      ],
+      "sequence_counts": [
+        4040,
+        0,
+        0,
+        0,
+        0,
+        0,
+        511,
+        0,
+        130,
+        306,
+        66,
+        175,
+        587,
+        151,
+        0,
+        154,
+        94,
+        93,
+        1225,
+        387,
+        248,
+        0,
+        187,
+        205,
+        484,
+        196,
+        72,
+        99,
+        0,
+        47,
+        311,
+        106,
+        44,
+        55,
+        27,
+        0
+      ],
+      "frequency_wait": 0.2028,
+      "frequency_reveal": 0.5449,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 1188,
+          "corrected": 213,
+          "spoiled": 132
+        },
+        {
+          "action": 2,
+          "n": 1079,
+          "corrected": 69,
+          "spoiled": 37
+        },
+        {
+          "action": 3,
+          "n": 2252,
+          "corrected": 179,
+          "spoiled": 107
+        },
+        {
+          "action": 4,
+          "n": 898,
+          "corrected": 77,
+          "spoiled": 39
+        },
+        {
+          "action": 5,
+          "n": 543,
+          "corrected": 43,
+          "spoiled": 20
+        },
+        {
+          "action": 1,
+          "n": 840,
+          "corrected": 186,
+          "spoiled": 83
+        },
+        {
+          "action": 2,
+          "n": 494,
+          "corrected": 58,
+          "spoiled": 25
+        },
+        {
+          "action": 3,
+          "n": 614,
+          "corrected": 72,
+          "spoiled": 36
+        },
+        {
+          "action": 4,
+          "n": 374,
+          "corrected": 54,
+          "spoiled": 14
+        },
+        {
+          "action": 5,
+          "n": 520,
+          "corrected": 75,
+          "spoiled": 20
+        }
+      ]
+    },
+    "F_price_refit_1.0": {
+      "utility": 0.6918839812278748,
+      "accuracy": 0.7046999931335449,
+      "cost": 0.012815998867154121,
+      "depth": [
+        0.2672,
+        0.2795,
+        0.4533
+      ],
+      "sequence_counts": [
+        2672,
+        0,
+        0,
+        0,
+        0,
+        0,
+        257,
+        0,
+        39,
+        272,
+        338,
+        91,
+        675,
+        181,
+        0,
+        250,
+        513,
+        84,
+        542,
+        215,
+        79,
+        0,
+        474,
+        169,
+        829,
+        305,
+        101,
+        378,
+        0,
+        139,
+        492,
+        212,
+        25,
+        191,
+        477,
+        0
+      ],
+      "frequency_wait": 0.191,
+      "frequency_reveal": 0.7071,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 997,
+          "corrected": 127,
+          "spoiled": 85
+        },
+        {
+          "action": 2,
+          "n": 1703,
+          "corrected": 111,
+          "spoiled": 48
+        },
+        {
+          "action": 3,
+          "n": 1479,
+          "corrected": 104,
+          "spoiled": 72
+        },
+        {
+          "action": 4,
+          "n": 1752,
+          "corrected": 95,
+          "spoiled": 58
+        },
+        {
+          "action": 5,
+          "n": 1397,
+          "corrected": 112,
+          "spoiled": 59
+        },
+        {
+          "action": 1,
+          "n": 913,
+          "corrected": 184,
+          "spoiled": 78
+        },
+        {
+          "action": 2,
+          "n": 244,
+          "corrected": 19,
+          "spoiled": 9
+        },
+        {
+          "action": 3,
+          "n": 1091,
+          "corrected": 74,
+          "spoiled": 48
+        },
+        {
+          "action": 4,
+          "n": 1802,
+          "corrected": 156,
+          "spoiled": 66
+        },
+        {
+          "action": 5,
+          "n": 483,
+          "corrected": 53,
+          "spoiled": 28
+        }
+      ]
+    },
+    "F_price_frozen_1.0": {
+      "utility": 0.6908594965934753,
+      "accuracy": 0.7056000232696533,
+      "cost": 0.014740499667823315,
+      "depth": [
+        0.1519,
+        0.327,
+        0.5211
+      ],
+      "sequence_counts": [
+        1519,
+        0,
+        0,
+        0,
+        0,
+        0,
+        304,
+        0,
+        75,
+        324,
+        432,
+        119,
+        1107,
+        177,
+        0,
+        412,
+        639,
+        113,
+        217,
+        170,
+        39,
+        0,
+        244,
+        122,
+        535,
+        255,
+        72,
+        355,
+        0,
+        128,
+        1107,
+        241,
+        44,
+        318,
+        932,
+        0
+      ],
+      "frequency_wait": 0.2097,
+      "frequency_reveal": 0.8177,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 1254,
+          "corrected": 153,
+          "spoiled": 118
+        },
+        {
+          "action": 2,
+          "n": 2448,
+          "corrected": 134,
+          "spoiled": 72
+        },
+        {
+          "action": 3,
+          "n": 792,
+          "corrected": 58,
+          "spoiled": 40
+        },
+        {
+          "action": 4,
+          "n": 1345,
+          "corrected": 76,
+          "spoiled": 44
+        },
+        {
+          "action": 5,
+          "n": 2642,
+          "corrected": 161,
+          "spoiled": 66
+        },
+        {
+          "action": 1,
+          "n": 843,
+          "corrected": 174,
+          "spoiled": 80
+        },
+        {
+          "action": 2,
+          "n": 230,
+          "corrected": 23,
+          "spoiled": 6
+        },
+        {
+          "action": 3,
+          "n": 1409,
+          "corrected": 103,
+          "spoiled": 59
+        },
+        {
+          "action": 4,
+          "n": 2247,
+          "corrected": 177,
+          "spoiled": 93
+        },
+        {
+          "action": 5,
+          "n": 482,
+          "corrected": 42,
+          "spoiled": 30
+        }
+      ]
+    },
+    "V_price_refit_1.0": {
+      "utility": 0.6934079527854919,
+      "accuracy": 0.7042999863624573,
+      "cost": 0.010892000049352646,
+      "depth": [
+        0.3707,
+        0.2732,
+        0.3561
+      ],
+      "sequence_counts": [
+        3707,
+        0,
+        0,
+        0,
+        0,
+        0,
+        504,
+        0,
+        32,
+        39,
+        105,
+        448,
+        556,
+        132,
+        0,
+        80,
+        64,
+        230,
+        550,
+        144,
+        44,
+        0,
+        85,
+        370,
+        517,
+        398,
+        90,
+        122,
+        0,
+        534,
+        605,
+        274,
+        45,
+        149,
+        176,
+        0
+      ],
+      "frequency_wait": 0.2076,
+      "frequency_reveal": 0.5789,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 1128,
+          "corrected": 140,
+          "spoiled": 104
+        },
+        {
+          "action": 2,
+          "n": 1062,
+          "corrected": 69,
+          "spoiled": 26
+        },
+        {
+          "action": 3,
+          "n": 1193,
+          "corrected": 77,
+          "spoiled": 50
+        },
+        {
+          "action": 4,
+          "n": 1661,
+          "corrected": 174,
+          "spoiled": 88
+        },
+        {
+          "action": 5,
+          "n": 1249,
+          "corrected": 125,
+          "spoiled": 46
+        },
+        {
+          "action": 1,
+          "n": 948,
+          "corrected": 185,
+          "spoiled": 101
+        },
+        {
+          "action": 2,
+          "n": 211,
+          "corrected": 13,
+          "spoiled": 8
+        },
+        {
+          "action": 3,
+          "n": 390,
+          "corrected": 56,
+          "spoiled": 23
+        },
+        {
+          "action": 4,
+          "n": 430,
+          "corrected": 33,
+          "spoiled": 21
+        },
+        {
+          "action": 5,
+          "n": 1582,
+          "corrected": 174,
+          "spoiled": 99
+        }
+      ]
+    },
+    "V_price_frozen_1.0": {
+      "utility": 0.6929654479026794,
+      "accuracy": 0.7046999931335449,
+      "cost": 0.011734500527381897,
+      "depth": [
+        0.3028,
+        0.3009,
+        0.3963
+      ],
+      "sequence_counts": [
+        3028,
+        0,
+        0,
+        0,
+        0,
+        0,
+        239,
+        0,
+        8,
+        26,
+        53,
+        293,
+        743,
+        181,
+        0,
+        81,
+        174,
+        342,
+        553,
+        164,
+        45,
+        0,
+        135,
+        657,
+        915,
+        462,
+        79,
+        90,
+        0,
+        626,
+        559,
+        173,
+        18,
+        135,
+        221,
+        0
+      ],
+      "frequency_wait": 0.1599,
+      "frequency_reveal": 0.6733,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 619,
+          "corrected": 82,
+          "spoiled": 64
+        },
+        {
+          "action": 2,
+          "n": 1521,
+          "corrected": 78,
+          "spoiled": 39
+        },
+        {
+          "action": 3,
+          "n": 1554,
+          "corrected": 121,
+          "spoiled": 86
+        },
+        {
+          "action": 4,
+          "n": 2172,
+          "corrected": 161,
+          "spoiled": 91
+        },
+        {
+          "action": 5,
+          "n": 1106,
+          "corrected": 90,
+          "spoiled": 36
+        },
+        {
+          "action": 1,
+          "n": 980,
+          "corrected": 207,
+          "spoiled": 98
+        },
+        {
+          "action": 2,
+          "n": 150,
+          "corrected": 10,
+          "spoiled": 8
+        },
+        {
+          "action": 3,
+          "n": 332,
+          "corrected": 47,
+          "spoiled": 22
+        },
+        {
+          "action": 4,
+          "n": 583,
+          "corrected": 49,
+          "spoiled": 17
+        },
+        {
+          "action": 5,
+          "n": 1918,
+          "corrected": 193,
+          "spoiled": 93
+        }
+      ]
+    },
+    "J-direct_price_refit_1.0": {
+      "utility": 0.6900280117988586,
+      "accuracy": 0.7008000016212463,
+      "cost": 0.010771999135613441,
+      "depth": [
+        0.4049,
+        0.2282,
+        0.3669
+      ],
+      "sequence_counts": [
+        4049,
+        0,
+        0,
+        0,
+        0,
+        0,
+        221,
+        0,
+        90,
+        192,
+        97,
+        356,
+        661,
+        219,
+        0,
+        209,
+        79,
+        289,
+        402,
+        249,
+        66,
+        0,
+        59,
+        154,
+        612,
+        393,
+        76,
+        119,
+        0,
+        135,
+        386,
+        487,
+        118,
+        139,
+        143,
+        0
+      ],
+      "frequency_wait": 0.2304,
+      "frequency_reveal": 0.573,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 956,
+          "corrected": 121,
+          "spoiled": 61
+        },
+        {
+          "action": 2,
+          "n": 1457,
+          "corrected": 90,
+          "spoiled": 41
+        },
+        {
+          "action": 3,
+          "n": 930,
+          "corrected": 67,
+          "spoiled": 26
+        },
+        {
+          "action": 4,
+          "n": 1335,
+          "corrected": 88,
+          "spoiled": 49
+        },
+        {
+          "action": 5,
+          "n": 1273,
+          "corrected": 112,
+          "spoiled": 48
+        },
+        {
+          "action": 1,
+          "n": 1348,
+          "corrected": 261,
+          "spoiled": 166
+        },
+        {
+          "action": 2,
+          "n": 350,
+          "corrected": 22,
+          "spoiled": 9
+        },
+        {
+          "action": 3,
+          "n": 659,
+          "corrected": 58,
+          "spoiled": 37
+        },
+        {
+          "action": 4,
+          "n": 378,
+          "corrected": 40,
+          "spoiled": 18
+        },
+        {
+          "action": 5,
+          "n": 934,
+          "corrected": 80,
+          "spoiled": 39
+        }
+      ]
+    },
+    "J-direct_price_frozen_1.0": {
+      "utility": 0.6918999552726746,
+      "accuracy": 0.7049000263214111,
+      "cost": 0.013000000268220901,
+      "depth": [
+        0.2905,
+        0.2558,
+        0.4537
+      ],
+      "sequence_counts": [
+        2905,
+        0,
+        0,
+        0,
+        0,
+        0,
+        220,
+        0,
+        65,
+        228,
+        90,
+        369,
+        747,
+        380,
+        0,
+        259,
+        88,
+        292,
+        725,
+        544,
+        176,
+        0,
+        118,
+        311,
+        518,
+        399,
+        58,
+        78,
+        0,
+        210,
+        348,
+        441,
+        122,
+        119,
+        190,
+        0
+      ],
+      "frequency_wait": 0.2736,
+      "frequency_reveal": 0.6875,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 972,
+          "corrected": 101,
+          "spoiled": 76
+        },
+        {
+          "action": 2,
+          "n": 1766,
+          "corrected": 97,
+          "spoiled": 39
+        },
+        {
+          "action": 3,
+          "n": 1874,
+          "corrected": 113,
+          "spoiled": 69
+        },
+        {
+          "action": 4,
+          "n": 1263,
+          "corrected": 77,
+          "spoiled": 47
+        },
+        {
+          "action": 5,
+          "n": 1220,
+          "corrected": 118,
+          "spoiled": 35
+        },
+        {
+          "action": 1,
+          "n": 1764,
+          "corrected": 328,
+          "spoiled": 185
+        },
+        {
+          "action": 2,
+          "n": 421,
+          "corrected": 17,
+          "spoiled": 11
+        },
+        {
+          "action": 3,
+          "n": 684,
+          "corrected": 65,
+          "spoiled": 30
+        },
+        {
+          "action": 4,
+          "n": 486,
+          "corrected": 47,
+          "spoiled": 26
+        },
+        {
+          "action": 5,
+          "n": 1182,
+          "corrected": 83,
+          "spoiled": 42
+        }
+      ]
+    },
+    "J-gather_price_refit_1.0": {
+      "utility": 0.6979279518127441,
+      "accuracy": 0.708299994468689,
+      "cost": 0.010371999815106392,
+      "depth": [
+        0.3897,
+        0.2853,
+        0.325
+      ],
+      "sequence_counts": [
+        3897,
+        0,
+        0,
+        0,
+        0,
+        0,
+        466,
+        0,
+        42,
+        108,
+        57,
+        176,
+        714,
+        146,
+        0,
+        160,
+        99,
+        234,
+        399,
+        236,
+        87,
+        0,
+        77,
+        127,
+        639,
+        312,
+        111,
+        150,
+        0,
+        132,
+        635,
+        495,
+        92,
+        188,
+        221,
+        0
+      ],
+      "frequency_wait": 0.2038,
+      "frequency_reveal": 0.5637,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 849,
+          "corrected": 125,
+          "spoiled": 66
+        },
+        {
+          "action": 2,
+          "n": 1353,
+          "corrected": 105,
+          "spoiled": 44
+        },
+        {
+          "action": 3,
+          "n": 926,
+          "corrected": 57,
+          "spoiled": 41
+        },
+        {
+          "action": 4,
+          "n": 1344,
+          "corrected": 102,
+          "spoiled": 55
+        },
+        {
+          "action": 5,
+          "n": 1631,
+          "corrected": 179,
+          "spoiled": 66
+        },
+        {
+          "action": 1,
+          "n": 1189,
+          "corrected": 262,
+          "spoiled": 142
+        },
+        {
+          "action": 2,
+          "n": 332,
+          "corrected": 27,
+          "spoiled": 16
+        },
+        {
+          "action": 3,
+          "n": 606,
+          "corrected": 54,
+          "spoiled": 26
+        },
+        {
+          "action": 4,
+          "n": 454,
+          "corrected": 49,
+          "spoiled": 21
+        },
+        {
+          "action": 5,
+          "n": 669,
+          "corrected": 63,
+          "spoiled": 26
+        }
+      ]
+    },
+    "J-gather_price_frozen_1.0": {
+      "utility": 0.6946929693222046,
+      "accuracy": 0.7067999839782715,
+      "cost": 0.0121069997549057,
+      "depth": [
+        0.2798,
+        0.3459,
+        0.3743
+      ],
+      "sequence_counts": [
+        2798,
+        0,
+        0,
+        0,
+        0,
+        0,
+        432,
+        0,
+        53,
+        110,
+        51,
+        167,
+        503,
+        285,
+        0,
+        153,
+        101,
+        190,
+        970,
+        514,
+        161,
+        0,
+        202,
+        274,
+        715,
+        232,
+        77,
+        125,
+        0,
+        158,
+        839,
+        480,
+        95,
+        87,
+        228,
+        0
+      ],
+      "frequency_wait": 0.2324,
+      "frequency_reveal": 0.677,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 813,
+          "corrected": 99,
+          "spoiled": 66
+        },
+        {
+          "action": 2,
+          "n": 1232,
+          "corrected": 94,
+          "spoiled": 45
+        },
+        {
+          "action": 3,
+          "n": 2121,
+          "corrected": 160,
+          "spoiled": 97
+        },
+        {
+          "action": 4,
+          "n": 1307,
+          "corrected": 84,
+          "spoiled": 50
+        },
+        {
+          "action": 5,
+          "n": 1729,
+          "corrected": 153,
+          "spoiled": 56
+        },
+        {
+          "action": 1,
+          "n": 1511,
+          "corrected": 325,
+          "spoiled": 181
+        },
+        {
+          "action": 2,
+          "n": 386,
+          "corrected": 21,
+          "spoiled": 16
+        },
+        {
+          "action": 3,
+          "n": 475,
+          "corrected": 40,
+          "spoiled": 20
+        },
+        {
+          "action": 4,
+          "n": 582,
+          "corrected": 48,
+          "spoiled": 35
+        },
+        {
+          "action": 5,
+          "n": 789,
+          "corrected": 81,
+          "spoiled": 34
+        }
+      ]
+    },
+    "D_price_refit_2.0": {
+      "utility": 0.684499979019165,
+      "accuracy": 0.7088000178337097,
+      "cost": 0.024299999698996544,
+      "depth": [
+        0.3062,
+        0.3226,
+        0.3712
+      ],
+      "sequence_counts": [
+        3062,
+        0,
+        0,
+        0,
+        0,
+        0,
+        392,
+        0,
+        137,
+        25,
+        176,
+        202,
+        765,
+        456,
+        0,
+        60,
+        43,
+        131,
+        483,
+        431,
+        96,
+        0,
+        23,
+        60,
+        906,
+        573,
+        156,
+        48,
+        0,
+        159,
+        680,
+        608,
+        133,
+        28,
+        167,
+        0
+      ],
+      "frequency_wait": 0.3,
+      "frequency_reveal": 0.6546,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 932,
+          "corrected": 142,
+          "spoiled": 47
+        },
+        {
+          "action": 2,
+          "n": 1455,
+          "corrected": 73,
+          "spoiled": 38
+        },
+        {
+          "action": 3,
+          "n": 1093,
+          "corrected": 62,
+          "spoiled": 42
+        },
+        {
+          "action": 4,
+          "n": 1842,
+          "corrected": 140,
+          "spoiled": 79
+        },
+        {
+          "action": 5,
+          "n": 1616,
+          "corrected": 137,
+          "spoiled": 64
+        },
+        {
+          "action": 1,
+          "n": 2068,
+          "corrected": 385,
+          "spoiled": 221
+        },
+        {
+          "action": 2,
+          "n": 522,
+          "corrected": 41,
+          "spoiled": 20
+        },
+        {
+          "action": 3,
+          "n": 161,
+          "corrected": 17,
+          "spoiled": 9
+        },
+        {
+          "action": 4,
+          "n": 409,
+          "corrected": 42,
+          "spoiled": 22
+        },
+        {
+          "action": 5,
+          "n": 552,
+          "corrected": 53,
+          "spoiled": 25
+        }
+      ]
+    },
+    "D_price_frozen_2.0": {
+      "utility": 0.6838150024414062,
+      "accuracy": 0.708899974822998,
+      "cost": 0.025084998458623886,
+      "depth": [
+        0.2848,
+        0.3192,
+        0.396
+      ],
+      "sequence_counts": [
+        2848,
+        0,
+        0,
+        0,
+        0,
+        0,
+        220,
+        0,
+        96,
+        16,
+        151,
+        156,
+        1001,
+        720,
+        0,
+        78,
+        78,
+        201,
+        714,
+        598,
+        167,
+        0,
+        92,
+        93,
+        714,
+        543,
+        170,
+        49,
+        0,
+        157,
+        543,
+        361,
+        59,
+        24,
+        151,
+        0
+      ],
+      "frequency_wait": 0.2861,
+      "frequency_reveal": 0.6932,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 639,
+          "corrected": 101,
+          "spoiled": 39
+        },
+        {
+          "action": 2,
+          "n": 2078,
+          "corrected": 111,
+          "spoiled": 53
+        },
+        {
+          "action": 3,
+          "n": 1664,
+          "corrected": 115,
+          "spoiled": 64
+        },
+        {
+          "action": 4,
+          "n": 1633,
+          "corrected": 138,
+          "spoiled": 71
+        },
+        {
+          "action": 5,
+          "n": 1138,
+          "corrected": 93,
+          "spoiled": 51
+        },
+        {
+          "action": 1,
+          "n": 2222,
+          "corrected": 406,
+          "spoiled": 228
+        },
+        {
+          "action": 2,
+          "n": 492,
+          "corrected": 36,
+          "spoiled": 17
+        },
+        {
+          "action": 3,
+          "n": 167,
+          "corrected": 20,
+          "spoiled": 14
+        },
+        {
+          "action": 4,
+          "n": 472,
+          "corrected": 40,
+          "spoiled": 29
+        },
+        {
+          "action": 5,
+          "n": 607,
+          "corrected": 57,
+          "spoiled": 25
+        }
+      ]
+    },
+    "G_price_refit_2.0": {
+      "utility": 0.690788984298706,
+      "accuracy": 0.7078999876976013,
+      "cost": 0.017110997810959816,
+      "depth": [
+        0.4672,
+        0.2903,
+        0.2425
+      ],
+      "sequence_counts": [
+        4672,
+        0,
+        0,
+        0,
+        0,
+        0,
+        463,
+        0,
+        93,
+        185,
+        63,
+        131,
+        502,
+        84,
+        0,
+        141,
+        81,
+        72,
+        619,
+        131,
+        100,
+        0,
+        75,
+        61,
+        639,
+        241,
+        110,
+        186,
+        0,
+        51,
+        680,
+        214,
+        125,
+        195,
+        86,
+        0
+      ],
+      "frequency_wait": 0.1605,
+      "frequency_reveal": 0.4865,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 935,
+          "corrected": 171,
+          "spoiled": 97
+        },
+        {
+          "action": 2,
+          "n": 880,
+          "corrected": 67,
+          "spoiled": 38
+        },
+        {
+          "action": 3,
+          "n": 986,
+          "corrected": 77,
+          "spoiled": 39
+        },
+        {
+          "action": 4,
+          "n": 1227,
+          "corrected": 132,
+          "spoiled": 66
+        },
+        {
+          "action": 5,
+          "n": 1300,
+          "corrected": 149,
+          "spoiled": 49
+        },
+        {
+          "action": 1,
+          "n": 670,
+          "corrected": 165,
+          "spoiled": 80
+        },
+        {
+          "action": 2,
+          "n": 428,
+          "corrected": 50,
+          "spoiled": 26
+        },
+        {
+          "action": 3,
+          "n": 707,
+          "corrected": 87,
+          "spoiled": 43
+        },
+        {
+          "action": 4,
+          "n": 305,
+          "corrected": 41,
+          "spoiled": 18
+        },
+        {
+          "action": 5,
+          "n": 315,
+          "corrected": 51,
+          "spoiled": 18
+        }
+      ]
+    },
+    "G_price_frozen_2.0": {
+      "utility": 0.688620924949646,
+      "accuracy": 0.7067999839782715,
+      "cost": 0.018179001286625862,
+      "depth": [
+        0.4337,
+        0.3097,
+        0.2566
+      ],
+      "sequence_counts": [
+        4337,
+        0,
+        0,
+        0,
+        0,
+        0,
+        446,
+        0,
+        99,
+        242,
+        53,
+        139,
+        586,
+        140,
+        0,
+        152,
+        89,
+        94,
+        1250,
+        332,
+        230,
+        0,
+        178,
+        208,
+        499,
+        174,
+        67,
+        96,
+        0,
+        49,
+        316,
+        96,
+        41,
+        61,
+        26,
+        0
+      ],
+      "frequency_wait": 0.1721,
+      "frequency_reveal": 0.5217,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 979,
+          "corrected": 177,
+          "spoiled": 110
+        },
+        {
+          "action": 2,
+          "n": 1061,
+          "corrected": 69,
+          "spoiled": 39
+        },
+        {
+          "action": 3,
+          "n": 2198,
+          "corrected": 185,
+          "spoiled": 107
+        },
+        {
+          "action": 4,
+          "n": 885,
+          "corrected": 79,
+          "spoiled": 43
+        },
+        {
+          "action": 5,
+          "n": 540,
+          "corrected": 44,
+          "spoiled": 21
+        },
+        {
+          "action": 1,
+          "n": 742,
+          "corrected": 185,
+          "spoiled": 71
+        },
+        {
+          "action": 2,
+          "n": 437,
+          "corrected": 55,
+          "spoiled": 23
+        },
+        {
+          "action": 3,
+          "n": 551,
+          "corrected": 66,
+          "spoiled": 33
+        },
+        {
+          "action": 4,
+          "n": 346,
+          "corrected": 51,
+          "spoiled": 13
+        },
+        {
+          "action": 5,
+          "n": 490,
+          "corrected": 72,
+          "spoiled": 18
+        }
+      ]
+    },
+    "F_price_refit_2.0": {
+      "utility": 0.6803079843521118,
+      "accuracy": 0.7028999924659729,
+      "cost": 0.022591998800635338,
+      "depth": [
+        0.3286,
+        0.2862,
+        0.3852
+      ],
+      "sequence_counts": [
+        3286,
+        0,
+        0,
+        0,
+        0,
+        0,
+        208,
+        0,
+        21,
+        172,
+        235,
+        62,
+        769,
+        120,
+        0,
+        237,
+        494,
+        83,
+        620,
+        229,
+        72,
+        0,
+        422,
+        137,
+        728,
+        219,
+        90,
+        284,
+        0,
+        102,
+        537,
+        194,
+        29,
+        195,
+        455,
+        0
+      ],
+      "frequency_wait": 0.146,
+      "frequency_reveal": 0.6506,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 698,
+          "corrected": 95,
+          "spoiled": 70
+        },
+        {
+          "action": 2,
+          "n": 1703,
+          "corrected": 107,
+          "spoiled": 48
+        },
+        {
+          "action": 3,
+          "n": 1480,
+          "corrected": 109,
+          "spoiled": 65
+        },
+        {
+          "action": 4,
+          "n": 1423,
+          "corrected": 85,
+          "spoiled": 50
+        },
+        {
+          "action": 5,
+          "n": 1410,
+          "corrected": 116,
+          "spoiled": 47
+        },
+        {
+          "action": 1,
+          "n": 762,
+          "corrected": 159,
+          "spoiled": 61
+        },
+        {
+          "action": 2,
+          "n": 212,
+          "corrected": 17,
+          "spoiled": 5
+        },
+        {
+          "action": 3,
+          "n": 888,
+          "corrected": 69,
+          "spoiled": 44
+        },
+        {
+          "action": 4,
+          "n": 1606,
+          "corrected": 141,
+          "spoiled": 66
+        },
+        {
+          "action": 5,
+          "n": 384,
+          "corrected": 55,
+          "spoiled": 31
+        }
+      ]
+    },
+    "F_price_frozen_2.0": {
+      "utility": 0.6777949929237366,
+      "accuracy": 0.704800009727478,
+      "cost": 0.027004998177289963,
+      "depth": [
+        0.1873,
+        0.3617,
+        0.451
+      ],
+      "sequence_counts": [
+        1873,
+        0,
+        0,
+        0,
+        0,
+        0,
+        306,
+        0,
+        61,
+        218,
+        320,
+        94,
+        1233,
+        136,
+        0,
+        325,
+        579,
+        105,
+        256,
+        165,
+        33,
+        0,
+        224,
+        115,
+        600,
+        221,
+        69,
+        330,
+        0,
+        125,
+        1222,
+        210,
+        45,
+        284,
+        851,
+        0
+      ],
+      "frequency_wait": 0.1731,
+      "frequency_reveal": 0.7821,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 999,
+          "corrected": 126,
+          "spoiled": 95
+        },
+        {
+          "action": 2,
+          "n": 2378,
+          "corrected": 135,
+          "spoiled": 70
+        },
+        {
+          "action": 3,
+          "n": 793,
+          "corrected": 59,
+          "spoiled": 41
+        },
+        {
+          "action": 4,
+          "n": 1345,
+          "corrected": 76,
+          "spoiled": 45
+        },
+        {
+          "action": 5,
+          "n": 2612,
+          "corrected": 164,
+          "spoiled": 64
+        },
+        {
+          "action": 1,
+          "n": 732,
+          "corrected": 152,
+          "spoiled": 69
+        },
+        {
+          "action": 2,
+          "n": 208,
+          "corrected": 22,
+          "spoiled": 5
+        },
+        {
+          "action": 3,
+          "n": 1157,
+          "corrected": 98,
+          "spoiled": 49
+        },
+        {
+          "action": 4,
+          "n": 1974,
+          "corrected": 165,
+          "spoiled": 90
+        },
+        {
+          "action": 5,
+          "n": 439,
+          "corrected": 45,
+          "spoiled": 29
+        }
+      ]
+    },
+    "V_price_refit_2.0": {
+      "utility": 0.6837359666824341,
+      "accuracy": 0.7032999992370605,
+      "cost": 0.01956399902701378,
+      "depth": [
+        0.4188,
+        0.2701,
+        0.3111
+      ],
+      "sequence_counts": [
+        4188,
+        0,
+        0,
+        0,
+        0,
+        0,
+        456,
+        0,
+        25,
+        32,
+        83,
+        363,
+        540,
+        79,
+        0,
+        69,
+        53,
+        214,
+        539,
+        106,
+        33,
+        0,
+        74,
+        305,
+        555,
+        317,
+        75,
+        122,
+        0,
+        523,
+        611,
+        257,
+        49,
+        150,
+        182,
+        0
+      ],
+      "frequency_wait": 0.1718,
+      "frequency_reveal": 0.5356,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 959,
+          "corrected": 122,
+          "spoiled": 90
+        },
+        {
+          "action": 2,
+          "n": 955,
+          "corrected": 67,
+          "spoiled": 16
+        },
+        {
+          "action": 3,
+          "n": 1057,
+          "corrected": 65,
+          "spoiled": 45
+        },
+        {
+          "action": 4,
+          "n": 1592,
+          "corrected": 177,
+          "spoiled": 87
+        },
+        {
+          "action": 5,
+          "n": 1249,
+          "corrected": 139,
+          "spoiled": 52
+        },
+        {
+          "action": 1,
+          "n": 759,
+          "corrected": 163,
+          "spoiled": 82
+        },
+        {
+          "action": 2,
+          "n": 182,
+          "corrected": 11,
+          "spoiled": 9
+        },
+        {
+          "action": 3,
+          "n": 373,
+          "corrected": 50,
+          "spoiled": 27
+        },
+        {
+          "action": 4,
+          "n": 392,
+          "corrected": 34,
+          "spoiled": 21
+        },
+        {
+          "action": 5,
+          "n": 1405,
+          "corrected": 159,
+          "spoiled": 88
+        }
+      ]
+    },
+    "V_price_frozen_2.0": {
+      "utility": 0.6830160021781921,
+      "accuracy": 0.704800009727478,
+      "cost": 0.021783998236060143,
+      "depth": [
+        0.3326,
+        0.3101,
+        0.3573
+      ],
+      "sequence_counts": [
+        3326,
+        0,
+        0,
+        0,
+        0,
+        0,
+        203,
+        0,
+        5,
+        22,
+        39,
+        226,
+        772,
+        146,
+        0,
+        73,
+        147,
+        336,
+        598,
+        123,
+        36,
+        0,
+        133,
+        628,
+        947,
+        379,
+        66,
+        99,
+        0,
+        614,
+        581,
+        147,
+        18,
+        133,
+        203,
+        0
+      ],
+      "frequency_wait": 0.129,
+      "frequency_reveal": 0.6471,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 495,
+          "corrected": 71,
+          "spoiled": 47
+        },
+        {
+          "action": 2,
+          "n": 1474,
+          "corrected": 78,
+          "spoiled": 40
+        },
+        {
+          "action": 3,
+          "n": 1518,
+          "corrected": 120,
+          "spoiled": 87
+        },
+        {
+          "action": 4,
+          "n": 2105,
+          "corrected": 163,
+          "spoiled": 90
+        },
+        {
+          "action": 5,
+          "n": 1082,
+          "corrected": 92,
+          "spoiled": 35
+        },
+        {
+          "action": 1,
+          "n": 795,
+          "corrected": 178,
+          "spoiled": 82
+        },
+        {
+          "action": 2,
+          "n": 125,
+          "corrected": 10,
+          "spoiled": 6
+        },
+        {
+          "action": 3,
+          "n": 327,
+          "corrected": 49,
+          "spoiled": 21
+        },
+        {
+          "action": 4,
+          "n": 522,
+          "corrected": 48,
+          "spoiled": 18
+        },
+        {
+          "action": 5,
+          "n": 1804,
+          "corrected": 194,
+          "spoiled": 92
+        }
+      ]
+    },
+    "J-direct_price_refit_2.0": {
+      "utility": 0.6811419725418091,
+      "accuracy": 0.6991999745368958,
+      "cost": 0.01805799826979637,
+      "depth": [
+        0.4798,
+        0.224,
+        0.2962
+      ],
+      "sequence_counts": [
+        4798,
+        0,
+        0,
+        0,
+        0,
+        0,
+        170,
+        0,
+        55,
+        159,
+        58,
+        238,
+        681,
+        212,
+        0,
+        231,
+        57,
+        274,
+        376,
+        161,
+        53,
+        0,
+        61,
+        113,
+        612,
+        343,
+        51,
+        96,
+        0,
+        132,
+        401,
+        334,
+        83,
+        149,
+        102,
+        0
+      ],
+      "frequency_wait": 0.173,
+      "frequency_reveal": 0.5032,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 680,
+          "corrected": 95,
+          "spoiled": 43
+        },
+        {
+          "action": 2,
+          "n": 1455,
+          "corrected": 103,
+          "spoiled": 42
+        },
+        {
+          "action": 3,
+          "n": 764,
+          "corrected": 57,
+          "spoiled": 20
+        },
+        {
+          "action": 4,
+          "n": 1234,
+          "corrected": 94,
+          "spoiled": 46
+        },
+        {
+          "action": 5,
+          "n": 1069,
+          "corrected": 86,
+          "spoiled": 36
+        },
+        {
+          "action": 1,
+          "n": 1050,
+          "corrected": 211,
+          "spoiled": 121
+        },
+        {
+          "action": 2,
+          "n": 242,
+          "corrected": 16,
+          "spoiled": 6
+        },
+        {
+          "action": 3,
+          "n": 635,
+          "corrected": 58,
+          "spoiled": 33
+        },
+        {
+          "action": 4,
+          "n": 278,
+          "corrected": 33,
+          "spoiled": 8
+        },
+        {
+          "action": 5,
+          "n": 757,
+          "corrected": 70,
+          "spoiled": 39
+        }
+      ]
+    },
+    "J-direct_price_frozen_2.0": {
+      "utility": 0.6838239431381226,
+      "accuracy": 0.7074999809265137,
+      "cost": 0.02367599867284298,
+      "depth": [
+        0.3295,
+        0.2724,
+        0.3981
+      ],
+      "sequence_counts": [
+        3295,
+        0,
+        0,
+        0,
+        0,
+        0,
+        223,
+        0,
+        45,
+        181,
+        66,
+        278,
+        797,
+        299,
+        0,
+        254,
+        81,
+        250,
+        783,
+        473,
+        162,
+        0,
+        115,
+        297,
+        531,
+        346,
+        45,
+        88,
+        0,
+        201,
+        390,
+        393,
+        109,
+        122,
+        176,
+        0
+      ],
+      "frequency_wait": 0.2304,
+      "frequency_reveal": 0.6482,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 793,
+          "corrected": 87,
+          "spoiled": 65
+        },
+        {
+          "action": 2,
+          "n": 1681,
+          "corrected": 96,
+          "spoiled": 34
+        },
+        {
+          "action": 3,
+          "n": 1830,
+          "corrected": 113,
+          "spoiled": 65
+        },
+        {
+          "action": 4,
+          "n": 1211,
+          "corrected": 79,
+          "spoiled": 44
+        },
+        {
+          "action": 5,
+          "n": 1190,
+          "corrected": 119,
+          "spoiled": 35
+        },
+        {
+          "action": 1,
+          "n": 1511,
+          "corrected": 300,
+          "spoiled": 153
+        },
+        {
+          "action": 2,
+          "n": 361,
+          "corrected": 18,
+          "spoiled": 9
+        },
+        {
+          "action": 3,
+          "n": 645,
+          "corrected": 57,
+          "spoiled": 24
+        },
+        {
+          "action": 4,
+          "n": 438,
+          "corrected": 50,
+          "spoiled": 25
+        },
+        {
+          "action": 5,
+          "n": 1026,
+          "corrected": 85,
+          "spoiled": 38
+        }
+      ]
+    },
+    "J-gather_price_refit_2.0": {
+      "utility": 0.687580943107605,
+      "accuracy": 0.7059000134468079,
+      "cost": 0.01831899955868721,
+      "depth": [
+        0.4425,
+        0.2823,
+        0.2752
+      ],
+      "sequence_counts": [
+        4425,
+        0,
+        0,
+        0,
+        0,
+        0,
+        413,
+        0,
+        24,
+        78,
+        50,
+        123,
+        693,
+        143,
+        0,
+        156,
+        83,
+        202,
+        402,
+        193,
+        57,
+        0,
+        95,
+        118,
+        745,
+        327,
+        98,
+        133,
+        0,
+        148,
+        570,
+        314,
+        78,
+        181,
+        151,
+        0
+      ],
+      "frequency_wait": 0.1665,
+      "frequency_reveal": 0.5162,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 688,
+          "corrected": 102,
+          "spoiled": 60
+        },
+        {
+          "action": 2,
+          "n": 1277,
+          "corrected": 101,
+          "spoiled": 41
+        },
+        {
+          "action": 3,
+          "n": 865,
+          "corrected": 59,
+          "spoiled": 47
+        },
+        {
+          "action": 4,
+          "n": 1451,
+          "corrected": 125,
+          "spoiled": 67
+        },
+        {
+          "action": 5,
+          "n": 1294,
+          "corrected": 139,
+          "spoiled": 51
+        },
+        {
+          "action": 1,
+          "n": 977,
+          "corrected": 235,
+          "spoiled": 107
+        },
+        {
+          "action": 2,
+          "n": 257,
+          "corrected": 22,
+          "spoiled": 16
+        },
+        {
+          "action": 3,
+          "n": 548,
+          "corrected": 59,
+          "spoiled": 15
+        },
+        {
+          "action": 4,
+          "n": 379,
+          "corrected": 45,
+          "spoiled": 20
+        },
+        {
+          "action": 5,
+          "n": 591,
+          "corrected": 59,
+          "spoiled": 26
+        }
+      ]
+    },
+    "J-gather_price_frozen_2.0": {
+      "utility": 0.6849110126495361,
+      "accuracy": 0.7074000239372253,
+      "cost": 0.022489000111818314,
+      "depth": [
+        0.3092,
+        0.3562,
+        0.3346
+      ],
+      "sequence_counts": [
+        3092,
+        0,
+        0,
+        0,
+        0,
+        0,
+        389,
+        0,
+        43,
+        78,
+        43,
+        124,
+        545,
+        244,
+        0,
+        160,
+        92,
+        167,
+        1001,
+        452,
+        152,
+        0,
+        184,
+        267,
+        729,
+        195,
+        79,
+        119,
+        0,
+        155,
+        898,
+        413,
+        87,
+        79,
+        213,
+        0
+      ],
+      "frequency_wait": 0.1981,
+      "frequency_reveal": 0.6519,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 677,
+          "corrected": 86,
+          "spoiled": 55
+        },
+        {
+          "action": 2,
+          "n": 1208,
+          "corrected": 94,
+          "spoiled": 47
+        },
+        {
+          "action": 3,
+          "n": 2056,
+          "corrected": 162,
+          "spoiled": 96
+        },
+        {
+          "action": 4,
+          "n": 1277,
+          "corrected": 85,
+          "spoiled": 48
+        },
+        {
+          "action": 5,
+          "n": 1690,
+          "corrected": 154,
+          "spoiled": 55
+        },
+        {
+          "action": 1,
+          "n": 1304,
+          "corrected": 298,
+          "spoiled": 157
+        },
+        {
+          "action": 2,
+          "n": 361,
+          "corrected": 21,
+          "spoiled": 17
+        },
+        {
+          "action": 3,
+          "n": 436,
+          "corrected": 37,
+          "spoiled": 15
+        },
+        {
+          "action": 4,
+          "n": 532,
+          "corrected": 52,
+          "spoiled": 35
+        },
+        {
+          "action": 5,
+          "n": 713,
+          "corrected": 77,
+          "spoiled": 30
+        }
+      ]
+    }
+  },
+  "forced": {
+    "J": {
+      "utility": 0.6905964612960815,
+      "accuracy": 0.7060999870300293,
+      "cost": 0.01550350058823824,
+      "immediate": 0.6797000169754028,
+      "depth": [
+        0.0,
+        0.5465,
+        0.4535
+      ],
+      "sequence_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1083,
+        386,
+        0,
+        240,
+        160,
+        262,
+        1749,
+        646,
+        221,
+        0,
+        300,
+        355,
+        1212,
+        311,
+        113,
+        168,
+        0,
+        206,
+        1421,
+        594,
+        138,
+        139,
+        296,
+        0
+      ],
+      "frequency_wait": 0.1937,
+      "frequency_reveal": 1.0,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 2,
+          "n": 2131,
+          "corrected": 117,
+          "spoiled": 75
+        },
+        {
+          "action": 3,
+          "n": 3271,
+          "corrected": 189,
+          "spoiled": 127
+        },
+        {
+          "action": 4,
+          "n": 2010,
+          "corrected": 99,
+          "spoiled": 70
+        },
+        {
+          "action": 5,
+          "n": 2588,
+          "corrected": 181,
+          "spoiled": 80
+        },
+        {
+          "action": 1,
+          "n": 1937,
+          "corrected": 409,
+          "spoiled": 224
+        },
+        {
+          "action": 2,
+          "n": 472,
+          "corrected": 32,
+          "spoiled": 20
+        },
+        {
+          "action": 3,
+          "n": 547,
+          "corrected": 36,
+          "spoiled": 24
+        },
+        {
+          "action": 4,
+          "n": 756,
+          "corrected": 60,
+          "spoiled": 38
+        },
+        {
+          "action": 5,
+          "n": 823,
+          "corrected": 68,
+          "spoiled": 35
+        }
+      ]
+    },
+    "J_shuffled": {
+      "utility": 0.693126416788374,
+      "immediate": 0.6799670000000003
+    },
+    "D": {
+      "utility": 0.6934114694595337,
+      "accuracy": 0.7088000178337097,
+      "cost": 0.01538850087672472,
+      "immediate": 0.6791999936103821,
+      "depth": [
+        0.0,
+        0.5522,
+        0.4478
+      ],
+      "sequence_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2077,
+        512,
+        0,
+        317,
+        143,
+        394,
+        1179,
+        483,
+        239,
+        0,
+        230,
+        320,
+        1210,
+        534,
+        162,
+        193,
+        0,
+        248,
+        1056,
+        292,
+        100,
+        102,
+        209,
+        0
+      ],
+      "frequency_wait": 0.1821,
+      "frequency_reveal": 1.0,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 2,
+          "n": 3443,
+          "corrected": 153,
+          "spoiled": 88
+        },
+        {
+          "action": 3,
+          "n": 2451,
+          "corrected": 142,
+          "spoiled": 101
+        },
+        {
+          "action": 4,
+          "n": 2347,
+          "corrected": 163,
+          "spoiled": 101
+        },
+        {
+          "action": 5,
+          "n": 1759,
+          "corrected": 126,
+          "spoiled": 65
+        },
+        {
+          "action": 1,
+          "n": 1821,
+          "corrected": 425,
+          "spoiled": 204
+        },
+        {
+          "action": 2,
+          "n": 501,
+          "corrected": 39,
+          "spoiled": 25
+        },
+        {
+          "action": 3,
+          "n": 612,
+          "corrected": 47,
+          "spoiled": 33
+        },
+        {
+          "action": 4,
+          "n": 582,
+          "corrected": 39,
+          "spoiled": 25
+        },
+        {
+          "action": 5,
+          "n": 962,
+          "corrected": 74,
+          "spoiled": 41
+        }
+      ]
+    },
+    "D_shuffled": {
+      "utility": 0.6941690617434979,
+      "immediate": 0.6795450000000004
+    },
+    "F": {
+      "utility": 0.6944519877433777,
+      "accuracy": 0.7098000049591064,
+      "cost": 0.015347999520599842,
+      "immediate": 0.6807000041007996,
+      "depth": [
+        0.0,
+        0.5572,
+        0.4428
+      ],
+      "sequence_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2025,
+        440,
+        0,
+        323,
+        191,
+        400,
+        524,
+        281,
+        45,
+        0,
+        71,
+        164,
+        1075,
+        432,
+        151,
+        151,
+        0,
+        146,
+        1948,
+        687,
+        216,
+        304,
+        426,
+        0
+      ],
+      "frequency_wait": 0.184,
+      "frequency_reveal": 1.0,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 2,
+          "n": 3379,
+          "corrected": 162,
+          "spoiled": 98
+        },
+        {
+          "action": 3,
+          "n": 1085,
+          "corrected": 78,
+          "spoiled": 48
+        },
+        {
+          "action": 4,
+          "n": 1955,
+          "corrected": 108,
+          "spoiled": 66
+        },
+        {
+          "action": 5,
+          "n": 3581,
+          "corrected": 207,
+          "spoiled": 99
+        },
+        {
+          "action": 1,
+          "n": 1840,
+          "corrected": 402,
+          "spoiled": 202
+        },
+        {
+          "action": 2,
+          "n": 412,
+          "corrected": 29,
+          "spoiled": 15
+        },
+        {
+          "action": 3,
+          "n": 778,
+          "corrected": 61,
+          "spoiled": 28
+        },
+        {
+          "action": 4,
+          "n": 688,
+          "corrected": 55,
+          "spoiled": 36
+        },
+        {
+          "action": 5,
+          "n": 710,
+          "corrected": 58,
+          "spoiled": 33
+        }
+      ]
+    },
+    "F_shuffled": {
+      "utility": 0.6952098767132259,
+      "immediate": 0.6812440000000004
+    },
+    "G": {
+      "utility": 0.6945634484291077,
+      "accuracy": 0.7099999785423279,
+      "cost": 0.015436500310897827,
+      "immediate": 0.6765000224113464,
+      "depth": [
+        0.0,
+        0.5505,
+        0.4495
+      ],
+      "sequence_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1259,
+        384,
+        0,
+        113,
+        147,
+        349,
+        2282,
+        795,
+        270,
+        0,
+        407,
+        554,
+        1111,
+        406,
+        88,
+        166,
+        0,
+        155,
+        853,
+        298,
+        77,
+        171,
+        115,
+        0
+      ],
+      "frequency_wait": 0.1883,
+      "frequency_reveal": 1.0,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 2,
+          "n": 2252,
+          "corrected": 100,
+          "spoiled": 64
+        },
+        {
+          "action": 3,
+          "n": 4308,
+          "corrected": 236,
+          "spoiled": 157
+        },
+        {
+          "action": 4,
+          "n": 1926,
+          "corrected": 131,
+          "spoiled": 72
+        },
+        {
+          "action": 5,
+          "n": 1514,
+          "corrected": 72,
+          "spoiled": 44
+        },
+        {
+          "action": 1,
+          "n": 1883,
+          "corrected": 413,
+          "spoiled": 193
+        },
+        {
+          "action": 2,
+          "n": 435,
+          "corrected": 28,
+          "spoiled": 15
+        },
+        {
+          "action": 3,
+          "n": 450,
+          "corrected": 27,
+          "spoiled": 17
+        },
+        {
+          "action": 4,
+          "n": 669,
+          "corrected": 67,
+          "spoiled": 20
+        },
+        {
+          "action": 5,
+          "n": 1058,
+          "corrected": 83,
+          "spoiled": 38
+        }
+      ]
+    },
+    "G_shuffled": {
+      "utility": 0.6926960868158735,
+      "immediate": 0.6787400000000003
+    },
+    "random": {
+      "utility": 0.6932480931282043,
+      "immediate": 0.678675
+    },
+    "fixed": {
+      "utility": 0.6975809335708618,
+      "accuracy": 0.7128999829292297,
+      "cost": 0.015318999998271465,
+      "immediate": 0.6855999827384949,
+      "depth": [
+        0.0,
+        0.5575,
+        0.4425
+      ],
+      "sequence_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5575,
+        1788,
+        661,
+        982,
+        994,
+        0
+      ],
+      "frequency_wait": 0.1788,
+      "frequency_reveal": 1.0,
+      "transitions": [
+        {
+          "action": 1,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 2,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 3,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 4,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        },
+        {
+          "action": 5,
+          "n": 10000,
+          "corrected": 604,
+          "spoiled": 311
+        },
+        {
+          "action": 1,
+          "n": 1788,
+          "corrected": 375,
+          "spoiled": 201
+        },
+        {
+          "action": 2,
+          "n": 661,
+          "corrected": 46,
+          "spoiled": 25
+        },
+        {
+          "action": 3,
+          "n": 982,
+          "corrected": 79,
+          "spoiled": 35
+        },
+        {
+          "action": 4,
+          "n": 994,
+          "corrected": 81,
+          "spoiled": 47
+        },
+        {
+          "action": 5,
+          "n": 0,
+          "corrected": 0,
+          "spoiled": 0
+        }
+      ]
+    }
+  },
+  "spatial": {
+    "random": {
+      "accuracy": 0.6967149999999999,
+      "after_wait": 0.695175,
+      "after_reveal": 0.6971
+    },
+    "fixed": {
+      "accuracy": 0.699720025062561,
+      "after_wait": 0.7002999782562256,
+      "after_reveal": 0.6995750069618225
+    },
+    "D_native": {
+      "accuracy": 0.7010599970817566,
+      "after_wait": 0.6966999769210815,
+      "after_reveal": 0.7021499872207642,
+      "counts": [
+        19173,
+        3261,
+        14308,
+        13258
+      ],
+      "corrected": 2748,
+      "spoiled": 1519,
+      "disagreement_uniform": 0
+    },
+    "D_native_shuffled": {
+      "accuracy": 0.6992157843713089,
+      "after_wait": 0.6979019844006747,
+      "after_reveal": 0.6995442343639675
+    },
+    "G_native": {
+      "accuracy": 0.6987400054931641,
+      "after_wait": 0.6970000267028809,
+      "after_reveal": 0.6991750001907349,
+      "counts": [
+        13486,
+        17721,
+        6961,
+        11832
+      ],
+      "corrected": 2661,
+      "spoiled": 1548,
+      "disagreement_uniform": 30262
+    },
+    "G_native_shuffled": {
+      "accuracy": 0.6976831844055653,
+      "after_wait": 0.6965579844307155,
+      "after_reveal": 0.6979644843992777
+    },
+    "F_native": {
+      "accuracy": 0.6996399760246277,
+      "after_wait": 0.6991999745368958,
+      "after_reveal": 0.6997500061988831,
+      "counts": [
+        4019,
+        15649,
+        25080,
+        5252
+      ],
+      "corrected": 2704,
+      "spoiled": 1546,
+      "disagreement_uniform": 34533
+    },
+    "F_native_shuffled": {
+      "accuracy": 0.6988909843785688,
+      "after_wait": 0.6977799844034016,
+      "after_reveal": 0.6991687343723606
+    },
+    "F_Uniform": {
+      "accuracy": 0.6998000144958496,
+      "after_wait": 0.6965000033378601,
+      "after_reveal": 0.7006250023841858,
+      "counts": [
+        9945,
+        6513,
+        7353,
+        26189
+      ],
+      "corrected": 2722,
+      "spoiled": 1556,
+      "disagreement_uniform": 0
+    },
+    "F_Learned": {
+      "accuracy": 0.7006400227546692,
+      "after_wait": 0.6980999708175659,
+      "after_reveal": 0.7012749910354614,
+      "counts": [
+        9898,
+        5193,
+        8014,
+        26895
+      ],
+      "corrected": 2743,
+      "spoiled": 1535,
+      "disagreement_uniform": 15378
+    },
+    "F_Learned_permuted": {
+      "accuracy": 0.699951384354867,
+      "after_wait": 0.6981899843942374,
+      "after_reveal": 0.7003917343450244
+    },
+    "F_Learned_exchanged": {
+      "accuracy": 0.6998421843573078,
+      "after_wait": 0.6978169844025746,
+      "after_reveal": 0.7003484843459912
+    },
+    "F_Sorted": {
+      "accuracy": 0.6996200084686279,
+      "after_wait": 0.6962000131607056,
+      "after_reveal": 0.7004749774932861,
+      "counts": [
+        10301,
+        5949,
+        7341,
+        26409
+      ],
+      "corrected": 2687,
+      "spoiled": 1530,
+      "disagreement_uniform": 13131
+    },
+    "G_Uniform": {
+      "accuracy": 0.7004799842834473,
+      "after_wait": 0.6984999775886536,
+      "after_reveal": 0.7009750008583069,
+      "counts": [
+        12970,
+        8358,
+        21456,
+        7216
+      ],
+      "corrected": 2722,
+      "spoiled": 1522,
+      "disagreement_uniform": 0
+    },
+    "G_Learned": {
+      "accuracy": 0.7002400159835815,
+      "after_wait": 0.6996999979019165,
+      "after_reveal": 0.7003750205039978,
+      "counts": [
+        13068,
+        9423,
+        20122,
+        7387
+      ],
+      "corrected": 2753,
+      "spoiled": 1565,
+      "disagreement_uniform": 15556
+    },
+    "G_Learned_permuted": {
+      "accuracy": 0.6996725843610987,
+      "after_wait": 0.6985429843863472,
+      "after_reveal": 0.6999549843547865
+    },
+    "G_Learned_exchanged": {
+      "accuracy": 0.6999861843540892,
+      "after_wait": 0.6993529843682423,
+      "after_reveal": 0.7001444843505509
+    },
+    "G_Sorted": {
+      "accuracy": 0.7003999948501587,
+      "after_wait": 0.6995999813079834,
+      "after_reveal": 0.7006000280380249,
+      "counts": [
+        12606,
+        9853,
+        20196,
+        7345
+      ],
+      "corrected": 2726,
+      "spoiled": 1530,
+      "disagreement_uniform": 13645
+    }
+  }
+}
